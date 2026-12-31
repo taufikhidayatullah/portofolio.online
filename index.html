@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -76,10 +76,10 @@
       <div class="hero-right">
         <div class="hero-portrait-box">
           <img
-            src="https://lh3.googleusercontent.com/d/1AN2vEZx9pKiBtTbMGRrVq_VFd0t150x2=s1200"
+            src="https://lh3.googleusercontent.com/d/1ES7kc4ESI89jOzFMP7ycjnp6HZFCFySK=s1200"
             alt="Taufik Hidayatullah"
             referrerpolicy="no-referrer"
-            onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='https://drive.google.com/thumbnail?id=1AN2vEZx9pKiBtTbMGRrVq_VFd0t150x2&sz=w1200';}else{this.style.display='none';}"
+            onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='https://drive.google.com/thumbnail?id=1ES7kc4ESI89jOzFMP7ycjnp6HZFCFySK&sz=w1200';}else{this.style.display='none';}"
           >
         </div>
       </div>
@@ -404,7 +404,7 @@
         <div class="data-stream-track"><div class="data-stream-packet"></div></div>
       </div>
 
-      <!-- REALTIME GRAPH UNTUK KE-5 HALAMAN FACEBOOK + DUAL SPLIT SPILL BARANG MURAH (FB & IG) -->
+      <!-- REALTIME GRAPH UNTUK KE-5 HALAMAN + DUAL CHARTS KHUSUS SPILL BARANG MURAH (FB & IG) -->
       <div class="analytics-panel">
         <div class="analytics-header">
           <div class="analytics-title">
@@ -421,78 +421,88 @@
           </div>
         </div>
 
-        <!-- PANEL KHUSUS SPILL BARANG MURAH: DIBAGI 2 (FACEBOOK PAGE & INSTAGRAM BUSINESS) + TOMBOL STUDIO WEB APP -->
-        <div class="spill-split-box" id="spillDualPanel">
-          <div class="spill-split-top">
+        <!-- TAMPILAN NORMAL (1 GRAFIK UTAMA UNTUK SEMUA / FLASH / WARISAN / PULANG / DAPUR) -->
+        <div id="singleChartSection">
+          <div class="kpi-row-4">
+            <div class="kpi-card">
+              <small>Total Jangkauan (Reach)</small>
+              <strong id="kpiReach">0</strong>
+              <span id="kpiReachTrend">Memuat data live...</span>
+            </div>
+            <div class="kpi-card">
+              <small>Total Interaksi (Engagement)</small>
+              <strong id="kpiEngage">0</strong>
+              <span id="kpiEngageTrend">Likes, Komen &amp; Share</span>
+            </div>
+            <div class="kpi-card">
+              <small>Pertumbuhan Pengikut</small>
+              <strong id="kpiFollowers">0 Pengikut</strong>
+              <span id="kpiFollowersTrend">5 Halaman Terkelola</span>
+            </div>
+            <div class="kpi-card">
+              <small>Konten Terjadwal</small>
+              <strong id="kpiPosts">0 Post</strong>
+              <span>100% Otomatis</span>
+            </div>
+          </div>
+
+          <div class="chart-canvas-box">
+            <canvas id="fbGrowthChart"></canvas>
+          </div>
+        </div>
+
+        <!-- TAMPILAN KHUSUS SPILL BARANG MURAH: 2 GRAFIK TERPISAH (GRAFIK FB & GRAFIK IG) + TOMBOL INPUT STUDIO -->
+        <div id="spillDualSection" class="dual-charts-wrapper">
+          <div class="spill-studio-bar">
             <div>
-              <h4>Spill Barang Murah — Dual Platform Breakdown (Facebook &amp; Instagram)</h4>
-              <p>Sinkronisasi otomatis postingan katalog, komentar link affiliate, dan balasan Auto-DM Instagram</p>
+              <h4>Spill Barang Murah — Dual Platform Analytics (Facebook &amp; Instagram)</h4>
+              <p>Kelola input katalog produk, poster otomatis, antrean jadwal, dan Auto-DM langsung lewat Studio</p>
             </div>
             <a href="https://script.google.com/macros/s/AKfycbzlP3UalFsYBFexOvhsi7jSPa4OYMqIjyYokwClYrkIK4UYwq28BTz6wWHO5N7u7CTr/exec" target="_blank" rel="noopener" class="btn-webapp-launch">
-              <span>Buka AutoPost Studio Web App</span>
+              <span>+ Input Konten di AutoPost Studio</span>
               <span>↗</span>
             </a>
           </div>
-          <div class="spill-dual-grid">
-            <!-- Sisi Kiri: Facebook Page -->
-            <div class="platform-card">
-              <div class="platform-card-head">
-                <div class="platform-tag">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#38bdf8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                  <span>Facebook Page</span>
+
+          <div class="dual-charts-grid">
+            <!-- KIRI: GRAFIK FACEBOOK PAGE -->
+            <div class="platform-chart-card fb-card">
+              <div class="platform-chart-head">
+                <div class="platform-badge">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="#38bdf8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                  <span>Grafik Facebook Page</span>
                 </div>
-                <a href="https://www.facebook.com/barangmurah.co/" target="_blank" rel="noopener" style="font-size:11px;color:#38bdf8;text-decoration:none;">barangmurah.co ↗</a>
+                <a href="https://www.facebook.com/barangmurah.co/" target="_blank" rel="noopener" style="font-size:11.5px;color:#38bdf8;text-decoration:none;font-weight:600;">barangmurah.co ↗</a>
               </div>
-              <div class="platform-metrics-mini">
+              <div class="platform-sub-metrics">
                 <div><small>Jangkauan FB</small><strong id="spillFbReach">0</strong></div>
                 <div><small>Interaksi FB</small><strong id="spillFbEngage">0</strong></div>
                 <div><small>Pengikut / Post</small><strong id="spillFbFollowers">0</strong></div>
               </div>
+              <div class="dual-canvas-box">
+                <canvas id="spillFbChart"></canvas>
+              </div>
             </div>
 
-            <!-- Sisi Kanan: Instagram Business -->
-            <div class="platform-card">
-              <div class="platform-card-head">
-                <div class="platform-tag">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                  <span>Instagram Business</span>
+            <!-- KANAN: GRAFIK INSTAGRAM BUSINESS -->
+            <div class="platform-chart-card ig-card">
+              <div class="platform-chart-head">
+                <div class="platform-badge">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <span>Grafik Instagram Business</span>
                 </div>
-                <span style="font-size:11px;color:#f43f5e;">Auto-DM Active</span>
+                <span style="font-size:11px;color:#f43f5e;font-weight:600;">Auto-DM Active</span>
               </div>
-              <div class="platform-metrics-mini">
+              <div class="platform-sub-metrics">
                 <div><small>Jangkauan IG</small><strong id="spillIgReach">0</strong></div>
                 <div><small>Interaksi IG</small><strong id="spillIgEngage">0</strong></div>
                 <div><small>Pengikut IG</small><strong id="spillIgFollowers">0</strong></div>
               </div>
+              <div class="dual-canvas-box">
+                <canvas id="spillIgChart"></canvas>
+              </div>
             </div>
           </div>
-        </div>
-
-        <div class="kpi-row-4">
-          <div class="kpi-card">
-            <small>Total Jangkauan (Reach)</small>
-            <strong id="kpiReach">0</strong>
-            <span id="kpiReachTrend">Memuat data live...</span>
-          </div>
-          <div class="kpi-card">
-            <small>Total Interaksi (Engagement)</small>
-            <strong id="kpiEngage">0</strong>
-            <span id="kpiEngageTrend">Likes, Komen &amp; Share</span>
-          </div>
-          <div class="kpi-card">
-            <small>Pertumbuhan Pengikut</small>
-            <strong id="kpiFollowers">0 Pengikut</strong>
-            <span id="kpiFollowersTrend">5 Halaman Terkelola</span>
-          </div>
-          <div class="kpi-card">
-            <small>Konten Terjadwal</small>
-            <strong id="kpiPosts">0 Post</strong>
-            <span>100% Otomatis</span>
-          </div>
-        </div>
-
-        <div class="chart-canvas-box">
-          <canvas id="fbGrowthChart"></canvas>
         </div>
       </div>
     </div>
@@ -576,7 +586,7 @@
     </div>
   </section>
 
-  <!-- SCRIPT AUTO-SYNC PENUH & SCROLL REVEAL -->
+  <!-- SCRIPT AUTO-SYNC PENUH & DUAL CHARTS -->
   <script>
     const APPS_SCRIPT_REALTIME_URL = "https://script.google.com/macros/s/AKfycbwtEaGaPoAjHj1scTo53nphuQybFipAXWCMsgRqHr9IFlg5nRJmEPITvUdmMdCOXElr/exec";
 
@@ -595,8 +605,8 @@
       spill: {
         reach: "0", reachTrend: "FB & IG Terhubung", engage: "0", engageTrend: "Likes & Komentar", followers: "0 Pengikut", followersTrend: "Spill Barang Murah", posts: "0 Post",
         reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0],
-        fbDetail: { reach: "0", engage: "0", followers: "0" },
-        igDetail: { reach: "0", engage: "0", followers: "0" }
+        fbDetail: { reach: "0", engage: "0", followers: "0", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] },
+        igDetail: { reach: "0", engage: "0", followers: "0", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] }
       },
       flash: { reach: "0", reachTrend: "Memuat...", engage: "0", engageTrend: "-", followers: "0 Pengikut", followersTrend: "Flash Kabar", posts: "0 Post", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] },
       warisan: { reach: "0", reachTrend: "Memuat...", engage: "0", engageTrend: "-", followers: "0 Pengikut", followersTrend: "Warisan Adat Nusantara", posts: "0 Post", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] },
@@ -604,86 +614,100 @@
       dapur: { reach: "0", reachTrend: "Memuat...", engage: "0", engageTrend: "-", followers: "0 Pengikut", followersTrend: "Dapur Ummah Kita", posts: "0 Post", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] }
     };
 
-    const ctx = document.getElementById('fbGrowthChart').getContext('2d');
-    const fbChart = new Chart(ctx, {
-      type: 'line',
-      data: {
-        labels: analyticsData.labels,
-        datasets: [
-          {
-            label: 'Jangkauan (Reach)',
-            data: analyticsData.all.reachSeries,
-            borderColor: '#f8fafc',
-            backgroundColor: 'rgba(248, 250, 252, 0.12)',
-            borderWidth: 2.5,
-            tension: 0.38,
-            fill: true,
-            pointRadius: 3
-          },
-          {
-            label: 'Interaksi (Engagement)',
-            data: analyticsData.all.engageSeries,
-            borderColor: '#38bdf8',
-            backgroundColor: 'rgba(56, 189, 248, 0.08)',
-            borderWidth: 2,
-            tension: 0.38,
-            fill: true,
-            pointRadius: 3
-          }
-        ]
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: {
-            labels: { color: '#cbd5e1', font: { size: 11 } }
-          }
+    function buildChartConfig(reachColor, engageColor) {
+      return {
+        type: 'line',
+        data: {
+          labels: analyticsData.labels,
+          datasets: [
+            {
+              label: 'Jangkauan (Reach)',
+              data: [0,0,0,0,0,0],
+              borderColor: reachColor,
+              backgroundColor: reachColor + '1F',
+              borderWidth: 2.3,
+              tension: 0.38,
+              fill: true,
+              pointRadius: 3
+            },
+            {
+              label: 'Interaksi (Engagement)',
+              data: [0,0,0,0,0,0],
+              borderColor: engageColor,
+              backgroundColor: engageColor + '1A',
+              borderWidth: 2,
+              tension: 0.38,
+              fill: true,
+              pointRadius: 3
+            }
+          ]
         },
-        scales: {
-          x: {
-            ticks: { color: '#8b94a7', font: { size: 11 } },
-            grid: { color: 'rgba(255,255,255,0.05)' }
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { labels: { color: '#cbd5e1', font: { size: 11 } } }
           },
-          y: {
-            beginAtZero: true,
-            ticks: { color: '#8b94a7', font: { size: 11 } },
-            grid: { color: 'rgba(255,255,255,0.05)' }
+          scales: {
+            x: { ticks: { color: '#8b94a7', font: { size: 10.5 } }, grid: { color: 'rgba(255,255,255,0.05)' } },
+            y: { beginAtZero: true, ticks: { color: '#8b94a7', font: { size: 10.5 } }, grid: { color: 'rgba(255,255,255,0.05)' } }
           }
         }
-      }
-    });
+      };
+    }
+
+    const fbChart = new Chart(document.getElementById('fbGrowthChart').getContext('2d'), buildChartConfig('#f8fafc', '#38bdf8'));
+    const spillFbChart = new Chart(document.getElementById('spillFbChart').getContext('2d'), buildChartConfig('#38bdf8', '#93c5fd'));
+    const spillIgChart = new Chart(document.getElementById('spillIgChart').getContext('2d'), buildChartConfig('#f43f5e', '#fb7185'));
 
     function updateDashboard(key) {
       const d = analyticsData[key];
       if (!d) return;
 
-      const spillPanel = document.getElementById('spillDualPanel');
+      const singleSection = document.getElementById('singleChartSection');
+      const dualSection = document.getElementById('spillDualSection');
+
       if (key === 'spill') {
-        spillPanel.classList.add('active');
-        const fbD = d.fbDetail || { reach: d.reach, engage: d.engage, followers: d.followers };
-        const igD = d.igDetail || { reach: d.reach, engage: d.engage, followers: d.followers };
+        singleSection.style.display = 'none';
+        dualSection.classList.add('active');
+
+        const fbD = d.fbDetail || { reach: d.reach, engage: d.engage, followers: d.followers, reachSeries: d.reachSeries, engageSeries: d.engageSeries };
+        const igD = d.igDetail || { reach: "0", engage: "0", followers: "0", reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] };
+
         document.getElementById('spillFbReach').textContent = fbD.reach;
         document.getElementById('spillFbEngage').textContent = fbD.engage;
         document.getElementById('spillFbFollowers').textContent = fbD.followers;
+
         document.getElementById('spillIgReach').textContent = igD.reach;
         document.getElementById('spillIgEngage').textContent = igD.engage;
         document.getElementById('spillIgFollowers').textContent = igD.followers;
-      } else {
-        spillPanel.classList.remove('active');
-      }
 
-      document.getElementById('kpiReach').textContent = d.reach;
-      document.getElementById('kpiReachTrend').textContent = d.reachTrend;
-      document.getElementById('kpiEngage').textContent = d.engage;
-      document.getElementById('kpiEngageTrend').textContent = d.engageTrend;
-      document.getElementById('kpiFollowers').textContent = d.followers;
-      document.getElementById('kpiFollowersTrend').textContent = d.followersTrend;
-      document.getElementById('kpiPosts').textContent = d.posts;
-      fbChart.data.labels = analyticsData.labels;
-      fbChart.data.datasets[0].data = d.reachSeries;
-      fbChart.data.datasets[1].data = d.engageSeries;
-      fbChart.update();
+        spillFbChart.data.labels = analyticsData.labels;
+        spillFbChart.data.datasets[0].data = fbD.reachSeries || d.reachSeries;
+        spillFbChart.data.datasets[1].data = fbD.engageSeries || d.engageSeries;
+        spillFbChart.update();
+
+        spillIgChart.data.labels = analyticsData.labels;
+        spillIgChart.data.datasets[0].data = igD.reachSeries || [0,0,0,0,0,0];
+        spillIgChart.data.datasets[1].data = igD.engageSeries || [0,0,0,0,0,0];
+        spillIgChart.update();
+      } else {
+        dualSection.classList.remove('active');
+        singleSection.style.display = 'block';
+
+        document.getElementById('kpiReach').textContent = d.reach;
+        document.getElementById('kpiReachTrend').textContent = d.reachTrend;
+        document.getElementById('kpiEngage').textContent = d.engage;
+        document.getElementById('kpiEngageTrend').textContent = d.engageTrend;
+        document.getElementById('kpiFollowers').textContent = d.followers;
+        document.getElementById('kpiFollowersTrend').textContent = d.followersTrend;
+        document.getElementById('kpiPosts').textContent = d.posts;
+
+        fbChart.data.labels = analyticsData.labels;
+        fbChart.data.datasets[0].data = d.reachSeries;
+        fbChart.data.datasets[1].data = d.engageSeries;
+        fbChart.update();
+      }
     }
 
     document.querySelectorAll('.tab-btn').forEach(btn => {

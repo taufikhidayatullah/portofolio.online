@@ -946,5 +946,65 @@
       document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
     });
   </script>
+  <script>
+(function() {
+  function animateCounter(el, finalText) {
+    if (el.dataset.animating === finalText) return;
+    const match = finalText.match(/^([^\d]*)([\d.,]+)(.*)$/);
+    if (!match) return;
+
+    const prefix = match[1];
+    const numStr = match[2];
+    const suffix = match[3];
+    const targetVal = parseInt(numStr.replace(/\./g, '').replace(/,/g, ''), 10);
+
+    if (isNaN(targetVal) || targetVal === 0) return;
+
+    el.dataset.animating = finalText;
+    const duration = 1200; // Durasi animasi 1.2 detik
+    const startTime = performance.now();
+
+    function step(now) {
+      const progress = Math.min((now - startTime) / duration, 1);
+      // Efek melambat halus di akhir (easeOutQuart)
+      const ease = 1 - Math.pow(1 - progress, 4);
+      const currentVal = Math.round(targetVal * ease);
+      const formatted = currentVal.toLocaleString('id-ID');
+      el.textContent = prefix + formatted + suffix;
+
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = finalText;
+      }
+    }
+    requestAnimationFrame(step);
+  }
+
+  // Pantau perubahan angka secara otomatis saat data Live Sync masuk
+  const observer = new MutationObserver(() => {
+    const selectors = [
+      '.stat-value', '.metric-value', '.kpi-value',
+      '.donut-legend-item > span:last-child',
+      '#donutLegendList span:last-child',
+      '.spill-stat-value', '.dual-stat-val'
+    ];
+    document.querySelectorAll(selectors.join(',')).forEach(el => {
+      if (el.children.length === 0) {
+        const txt = el.textContent.trim();
+        if (/\d/.test(txt) && el.dataset.animating !== txt) {
+          animateCounter(el, txt);
+        }
+      }
+    });
+  });
+
+  observer.observe(document.body, {
+    childList: true,
+    subtree: true,
+    characterData: true
+  });
+})();
+</script>
 </body>
 </html>

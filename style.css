@@ -1776,3 +1776,55 @@ footer {
     padding: 14px;
   }
 }
+
+/* Daftar 6 Akun: Kotak terpisah 1 per 1 dengan jarak rapi */
+.donut-legend-list {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 8px !important;
+  width: 100% !important;
+}
+
+.donut-legend-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 6px !important;
+  background: rgba(9, 11, 15, 0.65) !important;
+  border: 1px solid var(--border-subtle) !important;
+  border-radius: 10px !important;
+  padding: 8px 11px !important;
+  font-size: 12px !important;
+}
+
+/* Di layar HP (Mobile): buat 2 kolom berjarak agar hemat tempat & tidak memanjang */
+@media (max-width: 768px) {
+  .donut-legend-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .donut-legend-item {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    padding: 9px 10px !important;
+    gap: 4px !important;
+  }
+
+  .donut-legend-left {
+    width: 100% !important;
+    font-size: 11px !important;
+    color: #94a3b8 !important;
+  }
+
+  /* Angka persentase menonjol di bawah nama akun (gaya kartu Spill Barang Murah) */
+  .donut-legend-item > span:last-child,
+  .donut-legend-pct {
+    font-family: var(--font-display) !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    padding-left: 14px !important;
+  }
+}

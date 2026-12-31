@@ -329,3 +329,129 @@
   </script>
 </body>
 </html>
+  <script>
+    const URLS = {
+      api: "https://google.com",
+      studio: "https://google.com",
+      photo: "https://google.com",
+      photoFallback: "https://googleusercontent.com",
+      cv: "https://google.com",
+      design: "https://google.com",
+      cert: "https://google.com",
+      wa: "https://wa.me",
+      li: "https://linkedin.com"
+    };
+    const NEON = [
+      { b: "#00f5d4", bg: "rgba(0,245,212,0.85)" },
+      { b: "#ff2a85", bg: "rgba(255,42,133,0.85)" },
+      { b: "#facc15", bg: "rgba(250,204,21,0.85)" },
+      { b: "#10b981", bg: "rgba(16,185,129,0.85)" },
+      { b: "#a855f7", bg: "rgba(168,85,247,0.85)" },
+      { b: "#38bdf8", bg: "rgba(56,189,248,0.85)" }
+    ];
+    let payload = null, tab = "all", charts = {};
+    const fmt = n => Number(n || 0).toLocaleString("id-ID");
+
+    function initLinks() {
+      const img = document.getElementById("heroPortraitImg");
+      img.src = URLS.photo;
+      img.onerror = () => { img.onerror = null; img.src = URLS.photoFallback; };
+      ["navWaBtn", "footWaBtn"].forEach(id => document.getElementById(id).href = URLS.wa);
+      ["heroCvBtn", "credEduBtn", "footCvBtn"].forEach(id => document.getElementById(id).href = URLS.cv);
+      ["heroLiBtn", "footLiBtn"].forEach(id => document.getElementById(id).href = URLS.li);
+      ["workDesignBtn", "footDriveBtn"].forEach(id => document.getElementById(id).href = URLS.design);
+      document.getElementById("credCertBtn").href = URLS.cert;
+      document.getElementById("studioLaunchBtn").href = URLS.studio;
+      const pages = [
+        ["Spill Barang Murah", "https://facebook.com"],
+        ["Flash Kabar", "https://facebook.com"],
+        ["Warisan Adat", "https://facebook.com"],
+        ["Pulang Kampung", "https://facebook.com"],
+        ["Dapur Ummah", "https://facebook.com"]
+      ];
+      document.getElementById("workPagePills").innerHTML = pages.map(p => `<a href="${p[1]}" target="_blank" rel="noopener">${p[0]} ↗</a>`).join("");
+      const tools = [["Ps","#31A8FF","Photoshop"],["Cv","#00C4CC","Canva"],["Xl","#22C55E","Excel / Sheets"],["Mt","#38BDF8","Meta Ads"],["Tk","#F43F5E","TikTok Ads"],["Gs","#60A5FA","Apps Script"]];
+      document.getElementById("toolsStackGrid").innerHTML = tools.map(t => `<div class="tool-tile"><div class="tool-svg-box"><strong style="color:${t[1]};font-family:Outfit,sans-serif;font-size:15px">${t[0]}</strong></div><span>${t[2]}</span></div>`).join("");
+    }
+
+    function lineCfg(labels, r, e) {
+      return {
+        type: "line",
+        data: {
+          labels: labels || ["M1","M2","M3","M4","M5","M6"],
+          datasets: [
+            { label: "Jangkauan", data: r || [], borderColor: "#38bdf8", backgroundColor: "rgba(56,189,248,0.14)", borderWidth: 2.5, tension: 0.38, fill: true },
+            { label: "Interaksi", data: e || [], borderColor: "#a855f7", backgroundColor: "rgba(168,85,247,0.08)", borderWidth: 2.2, tension: 0.38, fill: true }
+          ]
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: "#cbd5e1" } } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { beginAtZero: true, ticks: { color: "#94a3b8" } } } }
+      };
+    }
+
+    function render() {
+      if (!payload || !payload.pages) return;
+      const d = payload.pages[tab] || payload.pages.all;
+      document.getElementById("metricReach").textContent = fmt(d.reach);
+      document.getElementById("metricEngage").textContent = fmt(d.engagement);
+      document.getElementById("metricFollowers").textContent = fmt(d.followers);
+      document.getElementById("metricPosts").textContent = fmt(d.postsCount);
+      ["allModeCharts","spillDualCharts","singlePageChart","spillStudioBar"].forEach(id => document.getElementById(id).classList.add("hidden"));
+      Object.values(charts).forEach(c => c.destroy());
+      charts = {};
+
+      if (tab === "all") {
+        document.getElementById("allModeCharts").classList.remove("hidden");
+        charts.all = new Chart(document.getElementById("allLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
+        const items = payload.breakdown6 || [];
+        charts.donut = new Chart(document.getElementById("accountsDonutCanvas"), {
+          type: "doughnut",
+          data: {
+            labels: items.map(i => i.name),
+            datasets: [{ data: items.map(i => Math.max(Number(i.value || 1), 1)), backgroundColor: NEON.map(c => c.bg), borderColor: NEON.map(c => c.b), borderWidth: 2.5, hoverOffset: 10 }]
+          },
+          options: {
+            responsive: true, maintainAspectRatio: false, cutout: "66%",
+            plugins: {
+              legend: { display: false },
+              tooltip: { callbacks: { label: ctx => { const a = items[ctx.dataIndex] || {}; return [` Kontribusi: ${a.percent || 0}%`, ` Jangkauan: ${fmt(a.reach)}`, ` Interaksi: ${fmt(a.engagement)}`, ` ${fmt(a.followers)} Pengikut • ${fmt(a.postsCount)} Post`]; } } }
+            }
+          }
+        });
+      } else if (tab === "spill") {
+        document.getElementById("spillDualCharts").classList.remove("hidden");
+        document.getElementById("spillStudioBar").classList.remove("hidden");
+        const fb = d.fbDetail || d, ig = d.igDetail || d;
+        document.getElementById("spillFbMeta").textContent = `${fmt(fb.followers)} Pengikut • ${fmt(fb.postsCount)} Post`;
+        document.getElementById("spillIgMeta").textContent = `${fmt(ig.followers)} Pengikut • ${fmt(ig.postsCount)} Post`;
+        charts.fb = new Chart(document.getElementById("spillFbCanvas"), lineCfg(fb.labels || d.labels, fb.reachSeries, fb.engageSeries));
+        charts.ig = new Chart(document.getElementById("spillIgCanvas"), lineCfg(ig.labels || d.labels, ig.reachSeries, ig.engageSeries));
+      } else {
+        document.getElementById("singlePageChart").classList.remove("hidden");
+        document.getElementById("singleChartTitle").textContent = `Analitik — ${d.name || "Halaman"}`;
+        charts.single = new Chart(document.getElementById("singleLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
+      }
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
+      b.classList.add("active");
+      tab = b.dataset.page;
+      render();
+    }));
+
+    initLinks();
+    document.querySelectorAll(".reveal-up").forEach(el => el.classList.add("is-visible"));
+    fetch(URLS.api).then(r => r.json()).then(data => {
+      payload = data;
+      if (data.driveStats) {
+        if (data.driveStats.designsCount) document.getElementById("statDesignsCount").textContent = data.driveStats.designsCount;
+        if (data.driveStats.certsCount) document.getElementById("statCertsCount").textContent = data.driveStats.certsCount;
+      }
+      document.getElementById("syncStatusText").textContent = `Terhubung Live • Pembaruan: ${data.lastSynced || "Baru saja"}`;
+      render();
+    }).catch(() => {
+      document.getElementById("syncStatusText").textContent = "Menunggu koneksi Web App...";
+    });
+  </script>
+</body>
+</html>

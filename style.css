@@ -1754,3 +1754,25 @@ footer {
     align-items: center !important;
   }
 }
+
+/* Bungkus grafik garis menjadi kartu modern dengan pemisah sejajar seperti kartu donat */
+.all-charts-layout .chart-canvas-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid #38bdf8;
+  border-radius: 16px;
+  padding: 20px;
+  height: 100% !important;
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Pastikan tinggi kartu di layar HP tetap proporsional */
+@media (max-width: 768px) {
+  .all-charts-layout .chart-canvas-box {
+    min-height: 250px;
+    padding: 14px;
+  }
+}

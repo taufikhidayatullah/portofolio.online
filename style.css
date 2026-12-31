@@ -1712,8 +1712,13 @@ footer {
   }
 }
 
-/* Paksa Desktop: Badge "Live Sync" di atas, Donat (kiri) & Daftar Akun (kanan) di bawah */
+/* Sembunyikan panel donat secara default saat membuka tab akun satuan */
 .donut-panel-card {
+  display: none !important;
+}
+
+/* Tampilkan panel donat HANYA saat tab "Semua (6 Akun)" aktif (.with-donut) */
+.all-charts-layout.with-donut .donut-panel-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-top: 2px solid #818cf8;
@@ -1734,10 +1739,18 @@ footer {
   justify-content: flex-start !important;
 }
 
-/* Pastikan ukuran canvas donat di desktop lega dan tidak mengecil */
 .donut-panel-card .donut-canvas-wrap {
   width: 100% !important;
   height: 195px !important;
   max-width: 210px !important;
   margin: 0 auto !important;
+}
+
+/* Pastikan di tampilan HP (Mobile) tetap tersusun vertikal saat tab "Semua" aktif */
+@media (max-width: 768px) {
+  .all-charts-layout.with-donut .donut-panel-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
 }

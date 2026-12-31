@@ -129,30 +129,35 @@ header {
 /* ==========================================================================
    HERO SECTION
    ========================================================================== */
+/* Tambahan Efek Grid Memudar & Ambient Glow Lebih Tajam */
 .hero-section {
   position: relative;
-  padding: 46px 0 36px;
   overflow: hidden;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+  /* 1. Efek grid memudar lembut di atas dan bawah agar tidak terpotong kaku */
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 14%, black 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 14%, black 88%, transparent 100%);
 }
 
+/* 2. Cahaya pendar lebih terang & fokus di belakang bahu karakter 3D */
 .hero-glow-orb {
   position: absolute;
-  top: -80px;
-  right: 12%;
-  width: 440px;
-  height: 440px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.12), transparent 68%);
+  top: 12%;
+  right: 6%;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.30) 0%, rgba(14, 165, 233, 0.10) 45%, transparent 70%);
+  filter: blur(50px);
   pointer-events: none;
+  z-index: 0;
 }
 
 .hero-layout {
   position: relative;
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  align-items: end;
-  gap: 20px;
-  min-height: 540px;
+  z-index: 1;
 }
 
 .hero-left {

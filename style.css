@@ -1644,3 +1644,70 @@ footer {
   }
 }
 
+/* Merapikan Kartu Donat 6 Akun & Badge Hijau Live Sync */
+.donut-panel-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-top: 2px solid #818cf8;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  align-items: center;
+  gap: 14px 18px;
+}
+
+.donut-panel-head {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+/* Kotak Hijau "• Live Sync" dengan titik hijau di tengah-kiri */
+.live-sync-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #34d399;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+
+.live-sync-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: #10b981;
+  box-shadow: 0 0 8px #10b981;
+  flex-shrink: 0;
+  animation: livePulseGreen 1.8s infinite ease-in-out;
+}
+
+@keyframes livePulseGreen {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(1.25); }
+}
+
+/* Tampilan HP (Mobile) agar Donat & Daftar Akun tersusun vertikal rapi */
+@media (max-width: 768px) {
+  .donut-panel-card {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .donut-panel-head {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}

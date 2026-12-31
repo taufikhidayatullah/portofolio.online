@@ -1,11 +1,11 @@
 /* =========================================================================
-   STYLE.CSS — MODERN EDITORIAL & DYNAMIC MOTION PORTFOLIO (TAUFIK HIDAYATULLAH)
+   STYLE.CSS — ULTRA-CLEAN MODERN EDITORIAL PORTFOLIO (TAUFIK HIDAYATULLAH)
    ========================================================================= */
 
 :root {
   --bg-main: #090b0f;
   --bg-card: #12151d;
-  --bg-card-elevated: #181c26;
+  --bg-card-elevated: #171b26;
   --border-subtle: rgba(255, 255, 255, 0.08);
   --border-glow: rgba(148, 163, 184, 0.28);
   --text-primary: #f8fafc;
@@ -13,10 +13,11 @@
   --text-muted: #64748b;
   --accent-sky: #38bdf8;
   --accent-indigo: #818cf8;
+  --accent-pink: #f43f5e;
   --accent-emerald: #34d399;
-  --font-display: 'Syne', sans-serif;
-  --font-editorial: 'Space Grotesk', sans-serif;
-  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+  --font-editorial: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
 }
 
 * {
@@ -32,11 +33,11 @@ html {
 body {
   background-color: var(--bg-main);
   background-image:
-    radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.09), transparent 36%),
-    radial-gradient(circle at 88% 22%, rgba(129, 140, 248, 0.08), transparent 38%),
-    radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.06), transparent 44%),
-    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px);
+    radial-gradient(circle at 12% 8%, rgba(56, 189, 248, 0.08), transparent 36%),
+    radial-gradient(circle at 88% 22%, rgba(129, 140, 248, 0.07), transparent 38%),
+    radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.05), transparent 44%),
+    linear-gradient(rgba(255, 255, 255, 0.016) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.016) 1px, transparent 1px);
   background-size: 100% 100%, 100% 100%, 100% 100%, 48px 48px, 48px 48px;
   color: var(--text-primary);
   font-family: var(--font-body);
@@ -58,7 +59,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 60;
-  background: rgba(9, 11, 15, 0.82);
+  background: rgba(9, 11, 15, 0.85);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border-subtle);
@@ -82,16 +83,18 @@ header {
 }
 
 .brand-logo-link:hover {
-  transform: scale(1.04);
+  transform: scale(1.03);
 }
 
 .brand-text-sub {
-  font-family: var(--font-editorial);
-  font-size: 13px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: #e2e8f0;
+  background: linear-gradient(135deg, #ffffff 30%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .nav-menu {
@@ -107,7 +110,7 @@ header {
   font-size: 13px;
   font-weight: 500;
   color: var(--text-secondary);
-  letter-spacing: 0.03em;
+  letter-spacing: 0.02em;
   position: relative;
   padding: 4px 0;
   transition: color 0.25s ease;
@@ -145,19 +148,19 @@ header {
   font-family: var(--font-editorial);
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
   text-decoration: none;
-  box-shadow: 0 4px 18px rgba(255, 255, 255, 0.14);
+  box-shadow: 0 4px 18px rgba(255, 255, 255, 0.12);
   transition: all 0.25s ease;
 }
 
 .btn-pill-white:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(56, 189, 248, 0.28);
+  box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
 }
 
 /* =========================================================================
-   2. HERO SECTION (MODERN EDITORIAL & OVERLAP)
+   2. HERO SECTION (MINIMALIST ELEGANT & CLEAN OVERLAP)
    ========================================================================= */
 .hero-section {
   position: relative;
@@ -167,12 +170,12 @@ header {
 
 .hero-glow-orb {
   position: absolute;
-  top: 12%;
-  right: 14%;
+  top: 10%;
+  right: 12%;
   width: 360px;
   height: 360px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(56, 189, 248, 0.16) 0%, rgba(129, 140, 248, 0.06) 45%, transparent 72%);
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.14) 0%, rgba(129, 140, 248, 0.05) 45%, transparent 72%);
   filter: blur(28px);
   pointer-events: none;
   animation: orbFloat 8s ease-in-out infinite alternate;
@@ -180,7 +183,7 @@ header {
 
 @keyframes orbFloat {
   0% { transform: translate(0, 0) scale(1); }
-  100% { transform: translate(-24px, 18px) scale(1.08); }
+  100% { transform: translate(-20px, 16px) scale(1.06); }
 }
 
 .hero-layout {
@@ -201,21 +204,21 @@ header {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 13px;
+  padding: 6px 14px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.035);
   border: 1px solid rgba(255, 255, 255, 0.1);
   font-family: var(--font-editorial);
   font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.04em;
   color: #cbd5e1;
   margin-bottom: 18px;
 }
 
 .kicker-dot {
-  width: 7px;
-  height: 7px;
+  width: 6px;
+  height: 6px;
   border-radius: 50%;
   background: var(--accent-sky);
   box-shadow: 0 0 10px var(--accent-sky);
@@ -224,24 +227,24 @@ header {
 
 .hero-mega-title {
   font-family: var(--font-display);
-  font-size: clamp(3.1rem, 6.8vw, 5.6rem);
+  font-size: clamp(3rem, 6.2vw, 5.15rem);
   font-weight: 800;
-  line-height: 0.96;
-  letter-spacing: -0.03em;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
   text-transform: uppercase;
-  width: 132%;
-  background: linear-gradient(120deg, #ffffff 15%, #e2e8f0 48%, #94a3b8 78%, #ffffff 100%);
+  width: 124%;
+  background: linear-gradient(125deg, #ffffff 10%, #e2e8f0 45%, #94a3b8 80%, #ffffff 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 6px 24px rgba(0, 0, 0, 0.85));
-  animation: metalShimmer 7s linear infinite;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.85));
+  animation: metalShimmer 8s linear infinite;
   margin-bottom: 20px;
 }
 
 .hero-mega-title span {
   display: block;
-  background: linear-gradient(120deg, #cbd5e1 10%, #ffffff 45%, #38bdf8 85%);
+  background: linear-gradient(120deg, #e2e8f0 5%, #ffffff 42%, #7dd3fc 85%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -253,11 +256,11 @@ header {
 }
 
 .hero-subtext {
-  max-width: 440px;
+  max-width: 455px;
   font-size: 14.5px;
-  line-height: 1.7;
+  line-height: 1.72;
   color: #cbd5e1;
-  background: linear-gradient(90deg, rgba(9, 11, 15, 0.86) 0%, rgba(9, 11, 15, 0.45) 85%, transparent 100%);
+  background: linear-gradient(90deg, rgba(9, 11, 15, 0.88) 0%, rgba(9, 11, 15, 0.48) 85%, transparent 100%);
   padding: 6px 10px 6px 0;
   border-radius: 8px;
   margin-bottom: 24px;
@@ -267,21 +270,21 @@ header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 11px;
 }
 
 .btn-square-light {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 12px 22px;
+  padding: 12px 21px;
   border-radius: 10px;
-  background: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%);
   color: #090b0f;
   font-family: var(--font-editorial);
   font-size: 12.5px;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
   text-decoration: none;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
   transition: all 0.25s ease;
@@ -289,7 +292,6 @@ header {
 
 .btn-square-light:hover {
   transform: translateY(-2px);
-  background: #ffffff;
   box-shadow: 0 12px 28px rgba(56, 189, 248, 0.25);
 }
 
@@ -353,7 +355,7 @@ header {
   right: 0;
   bottom: 26px;
   z-index: 14;
-  background: rgba(15, 18, 26, 0.84);
+  background: rgba(15, 18, 26, 0.86);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 14px;
@@ -435,10 +437,13 @@ header {
 
 .stat-value {
   font-family: var(--font-display);
-  font-size: 26px;
-  font-weight: 800;
-  color: #ffffff;
-  line-height: 1.1;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #ffffff 25%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.15;
 }
 
 .stat-caption {
@@ -468,12 +473,14 @@ header {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-family: var(--font-editorial);
-  font-size: 13px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.14em;
-  color: #e2e8f0;
+  letter-spacing: 0.12em;
+  background: linear-gradient(90deg, #ffffff 30%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .section-label::before {
@@ -601,7 +608,7 @@ header {
 .ui-metric-big {
   font-family: var(--font-display);
   font-size: 20px;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
 }
 
@@ -688,8 +695,8 @@ header {
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
-  font-size: 16px;
-  font-weight: 800;
+  font-size: 17px;
+  font-weight: 700;
   color: #ffffff;
   border: 3px solid var(--accent-sky);
   box-shadow: 0 0 18px rgba(56, 189, 248, 0.25);
@@ -739,8 +746,8 @@ header {
 }
 
 .work-card-footer h3 {
-  font-family: var(--font-editorial);
-  font-size: 17px;
+  font-family: var(--font-display);
+  font-size: 17.5px;
   font-weight: 700;
   line-height: 1.25;
   color: #ffffff;
@@ -818,9 +825,9 @@ header {
 }
 
 .cap-box h4 {
-  font-family: var(--font-editorial);
-  font-size: 14.5px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
   color: #ffffff;
   margin-bottom: 4px;
 }
@@ -926,7 +933,7 @@ header {
 }
 
 /* =========================================================================
-   6. SMART CONTENT ENGINE (ANIMATED FLOW & REALTIME CHART)
+   6. SMART CONTENT ENGINE, WEB APP BUTTON & DUAL CHARTS (FB + IG)
    ========================================================================= */
 .live-badge {
   display: inline-flex;
@@ -939,6 +946,7 @@ header {
   color: var(--accent-emerald);
   font-size: 10.5px;
   letter-spacing: 0.08em;
+  -webkit-text-fill-color: var(--accent-emerald);
 }
 
 .live-pulse {
@@ -952,6 +960,28 @@ header {
 @keyframes pulseDot {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.35; transform: scale(1.35); }
+}
+
+.btn-webapp-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+  color: #090b0f;
+  font-family: var(--font-editorial);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.28);
+  transition: all 0.25s ease;
+}
+
+.btn-webapp-launch:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.42);
 }
 
 .autopost-wrapper {
@@ -1020,9 +1050,9 @@ header {
 }
 
 .pipe-node h4 {
-  font-family: var(--font-editorial);
-  font-size: 14px;
-  font-weight: 700;
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 600;
   color: #ffffff;
   margin-bottom: 5px;
 }
@@ -1074,8 +1104,8 @@ header {
 }
 
 .analytics-title h3 {
-  font-family: var(--font-editorial);
-  font-size: 17px;
+  font-family: var(--font-display);
+  font-size: 18px;
   font-weight: 700;
   color: #ffffff;
 }
@@ -1115,6 +1145,7 @@ header {
   border-color: transparent;
 }
 
+/* KPI Row 4 Columns */
 .kpi-row-4 {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1139,7 +1170,7 @@ header {
   display: block;
   font-family: var(--font-display);
   font-size: 22px;
-  font-weight: 800;
+  font-weight: 700;
   color: #ffffff;
   margin: 4px 0 2px;
 }
@@ -1149,8 +1180,111 @@ header {
   color: var(--accent-sky);
 }
 
+/* Single Chart Box (Default untuk 4 halaman lainnya) */
 .chart-canvas-box {
   height: 270px;
+  width: 100%;
+}
+
+/* Dual Chart Container Khusus Spill Barang Murah (FB di kiri, IG di kanan + Tombol Studio) */
+.dual-charts-wrapper {
+  display: none;
+}
+
+.dual-charts-wrapper.active {
+  display: block;
+}
+
+.spill-studio-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.09), rgba(244, 63, 94, 0.07));
+  border: 1px solid rgba(56, 189, 248, 0.24);
+}
+
+.spill-studio-bar h4 {
+  font-family: var(--font-display);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.spill-studio-bar p {
+  font-size: 12px;
+  color: #cbd5e1;
+}
+
+.dual-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.platform-chart-card {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 16px;
+}
+
+.platform-chart-card.fb-card {
+  border-top: 2px solid var(--accent-sky);
+}
+
+.platform-chart-card.ig-card {
+  border-top: 2px solid var(--accent-pink);
+}
+
+.platform-chart-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 8px;
+}
+
+.platform-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.platform-sub-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: rgba(9, 11, 15, 0.65);
+}
+
+.platform-sub-metrics div small {
+  display: block;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.platform-sub-metrics div strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.dual-canvas-box {
+  height: 220px;
   width: 100%;
 }
 
@@ -1181,8 +1315,8 @@ header {
 }
 
 .step-num {
-  font-family: var(--font-editorial);
-  font-size: 12px;
+  font-family: var(--font-display);
+  font-size: 12.5px;
   font-weight: 700;
   color: #ffffff;
   margin-bottom: 8px;
@@ -1221,7 +1355,7 @@ header {
   font-family: var(--font-display);
   font-size: clamp(1.7rem, 3vw, 2.35rem);
   font-weight: 800;
-  line-height: 1.05;
+  line-height: 1.08;
   background: linear-gradient(135deg, #ffffff 20%, #94a3b8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1296,7 +1430,6 @@ footer {
   color: var(--accent-sky);
 }
 
-/* Scroll Reveal Helper */
 .reveal-item {
   opacity: 0;
   transform: translateY(18px);
@@ -1314,7 +1447,8 @@ footer {
 @media (max-width: 960px) {
   .work-grid-3,
   .split-grid,
-  .cta-banner {
+  .cta-banner,
+  .dual-charts-grid {
     grid-template-columns: 1fr;
   }
   .pipeline-grid,
@@ -1337,8 +1471,8 @@ footer {
     padding-top: 8px;
   }
   .hero-mega-title {
-    font-size: 2.35rem;
-    width: 152%;
+    font-size: 2.25rem;
+    width: 146%;
     margin-bottom: 12px;
   }
   .hero-kicker {

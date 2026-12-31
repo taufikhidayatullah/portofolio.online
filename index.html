@@ -7,8 +7,60 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    /* Tema Dark Editorial & Metallic Silver untuk Tools & Certifications */
+    .tool-tile {
+      padding: 18px 12px !important;
+      gap: 10px !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      background: linear-gradient(165deg, #161922 0%, #0e1015 100%) !important;
+      transition: all 0.28s ease !important;
+    }
+    .tool-tile:hover {
+      border-color: rgba(226, 232, 240, 0.32) !important;
+      transform: translateY(-3px) !important;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.45) !important;
+    }
+    .tool-svg-wrap {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+    .cert-item {
+      align-items: center !important;
+      padding: 14px 16px !important;
+      gap: 14px !important;
+      border: 1px solid rgba(255, 255, 255, 0.08) !important;
+      background: linear-gradient(165deg, #161922 0%, #0e1015 100%) !important;
+    }
+    .cert-badge {
+      width: 46px !important;
+      height: 46px !important;
+      min-width: 46px !important;
+      border-radius: 12px !important;
+      background: linear-gradient(145deg, #232734, #13161e) !important;
+      color: #f8fafc !important;
+      border: 1px solid rgba(226, 232, 240, 0.22) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 6px 14px rgba(0, 0, 0, 0.35) !important;
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 2px !important;
+      font-size: 11px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.03em !important;
+      line-height: 1 !important;
+    }
+  </style>
 </head>
 <body>
 
@@ -219,74 +271,69 @@
       <div>
         <div class="section-top"><div class="section-label">Tools &amp; Technologies</div></div>
         <div class="tools-grid-3">
-          <!-- Adobe Photoshop SVG Icon -->
+          <!-- Photoshop Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <rect width="36" height="36" rx="8" fill="#001E36" stroke="#31A8FF" stroke-width="1.6"/>
-              <path d="M10.2 24V11.8h4.6c1.5 0 2.6.4 3.4 1.1.8.7 1.2 1.7 1.2 2.9 0 1.3-.4 2.3-1.2 3-.8.7-1.9 1.1-3.4 1.1h-2.1V24h-2.5zm2.5-6.1h1.9c.8 0 1.4-.2 1.8-.5.4-.4.6-.9.6-1.5 0-.7-.2-1.2-.6-1.5-.4-.4-1-.5-1.8-.5h-1.9v4zM24.2 24.2c-.9 0-1.7-.2-2.4-.5-.7-.3-1.2-.8-1.6-1.4l1.6-1.3c.3.4.6.7 1 .9.4.2.9.3 1.4.3.5 0 .9-.1 1.1-.3.3-.2.4-.4.4-.7 0-.3-.1-.5-.4-.7-.2-.2-.7-.3-1.3-.5l-1-.2c-.8-.2-1.4-.5-1.8-.9-.4-.4-.7-1-.7-1.7 0-.8.3-1.5.9-2 .6-.5 1.5-.8 2.6-.8.8 0 1.5.2 2.1.5.6.3 1.1.7 1.4 1.2l-1.5 1.3c-.2-.3-.5-.6-.9-.8-.4-.2-.8-.3-1.2-.3-.4 0-.8.1-1 .3-.2.2-.3.4-.3.7 0 .3.1.5.3.6.2.2.6.3 1.2.4l1 .2c.9.2 1.5.5 2 .9.4.4.7 1 .7 1.8 0 .9-.3 1.6-1 2.1-.6.6-1.5.8-2.6.8z" fill="#31A8FF"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="4.5" stroke="#60A5FA" stroke-width="1.6"/>
+                <path d="M7.5 16.2V7.8h3.1c1 0 1.8.3 2.3.8.5.5.8 1.2.8 2 0 .9-.3 1.6-.8 2-.5.5-1.3.7-2.3.7H9.3v2.9H7.5zm1.8-4.2h1.2c.5 0 .9-.1 1.2-.4.3-.2.4-.6.4-1 0-.5-.1-.8-.4-1-.3-.2-.7-.4-1.2-.4H9.3V12zM16.4 16.4c-.6 0-1.2-.1-1.6-.3-.5-.2-.8-.5-1.1-.9l1.1-.9c.2.3.4.5.7.6.3.1.6.2.9.2.3 0 .6-.1.8-.2.2-.1.3-.3.3-.5 0-.2-.1-.4-.3-.5-.2-.1-.5-.2-.9-.3l-.7-.2c-.6-.1-1-.3-1.3-.6-.3-.3-.4-.7-.4-1.2 0-.6.2-1 .6-1.4.4-.4 1-.5 1.8-.5.6 0 1.1.1 1.5.3.4.2.7.5 1 .8l-1 .9c-.2-.2-.4-.4-.6-.5-.3-.1-.5-.2-.8-.2-.3 0-.5.1-.7.2-.2.1-.2.3-.2.5 0 .2.1.3.2.4.2.1.4.2.8.3l.7.2c.6.1 1.1.3 1.4.6.3.3.5.7.5 1.2 0 .6-.2 1.1-.7 1.5-.5.4-1.1.5-1.9.5z" fill="#93C5FD"/>
+              </svg>
+            </div>
             <span>Photoshop</span>
           </div>
 
-          <!-- Canva SVG Icon -->
+          <!-- Canva Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <defs>
-                <linearGradient id="canvaGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#00C4CC"/>
-                  <stop offset="1" stop-color="#7D2AE8"/>
-                </linearGradient>
-              </defs>
-              <rect width="36" height="36" rx="8" fill="url(#canvaGrad)"/>
-              <path d="M22.8 20.6c-.4 0-.7.3-.9.7-.7 1.4-2.1 2.3-3.7 2.3-2.3 0-4-1.8-4-4.4 0-3 2.1-5.6 4.7-5.6 1.2 0 2 .6 2 1.4 0 .6-.4 1.1-.4 1.5 0 .4.3.7.8.7.9 0 1.8-.9 1.8-2.2 0-1.8-1.7-3.1-4.2-3.1-4.1 0-7.4 3.4-7.4 7.5 0 3.7 2.6 6.2 6.2 6.2 2.9 0 5.1-1.7 5.8-3.8.2-.6-.1-1.2-.7-1.2z" fill="#FFFFFF"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="9.5" stroke="#22D3EE" stroke-width="1.6"/>
+                <path d="M15.4 14.3c-.3 0-.5.2-.6.5-.5.9-1.4 1.5-2.5 1.5-1.5 0-2.7-1.2-2.7-2.9 0-2 1.4-3.7 3.1-3.7.8 0 1.3.4 1.3.9 0 .4-.3.7-.3 1 0 .3.2.5.5.5.6 0 1.2-.6 1.2-1.5 0-1.2-1.1-2.1-2.8-2.1-2.7 0-4.9 2.3-4.9 5 0 2.5 1.7 4.1 4.1 4.1 1.9 0 3.4-1.1 3.9-2.5.1-.4-.1-.8-.5-.8z" fill="#67E8F9"/>
+              </svg>
+            </div>
             <span>Canva</span>
           </div>
 
-          <!-- Excel & Google Sheets SVG Icon -->
+          <!-- Excel & Google Sheets Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <rect width="36" height="36" rx="8" fill="#0F3D26" stroke="#22C55E" stroke-width="1.6"/>
-              <rect x="9" y="9" width="18" height="18" rx="3" stroke="#4ADE80" stroke-width="1.6"/>
-              <path d="M9 15h18M9 21h18M15 9v18M21 9v18" stroke="#4ADE80" stroke-width="1.4"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="4" stroke="#4ADE80" stroke-width="1.6"/>
+                <path d="M3 9h18M3 15h18M9 3v18M15 3v18" stroke="#86EFAC" stroke-width="1.3"/>
+              </svg>
+            </div>
             <span>Excel / Sheets</span>
           </div>
 
-          <!-- Meta Ads SVG Icon -->
+          <!-- Meta Ads Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <defs>
-                <linearGradient id="metaGrad" x1="6" y1="12" x2="30" y2="24" gradientUnits="userSpaceOnUse">
-                  <stop stop-color="#0081FB"/>
-                  <stop offset="1" stop-color="#0064E0"/>
-                </linearGradient>
-              </defs>
-              <rect width="36" height="36" rx="8" fill="#0B192C" stroke="#38BDF8" stroke-width="1.5"/>
-              <path d="M12.2 13.5c-2.6 0-4.7 2.2-4.7 5 0 2.6 1.8 4.5 4.2 4.5 1.8 0 3.3-1.1 4.9-3.6l1.4-2.2 1.4 2.2c1.6 2.5 3.1 3.6 4.9 3.6 2.4 0 4.2-1.9 4.2-4.5 0-2.8-2.1-5-4.7-5-1.8 0-3.3 1-4.8 3.2l-1 1.5-1-1.5c-1.5-2.2-3-3.2-4.8-3.2z" stroke="url(#metaGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M7.6 8.5c-2.1 0-3.8 1.8-3.8 4 0 2.1 1.5 3.6 3.4 3.6 1.5 0 2.7-.9 4-2.9l1.1-1.8 1.1 1.8c1.3 2 2.5 2.9 4 2.9 1.9 0 3.4-1.5 3.4-3.6 0-2.2-1.7-4-3.8-4-1.5 0-2.7.8-3.9 2.6l-.8 1.2-.8-1.2c-1.2-1.8-2.4-2.6-3.9-2.6z" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
             <span>Meta Ads</span>
           </div>
 
-          <!-- TikTok Ads SVG Icon -->
+          <!-- TikTok Ads Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <rect width="36" height="36" rx="8" fill="#111318" stroke="#F43F5E" stroke-width="1.5"/>
-              <path d="M21.2 10v10.2a3.6 3.6 0 1 1-3.1-3.5" stroke="#22D3EE" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M22.2 10.6v10.2a3.6 3.6 0 1 1-3.1-3.5" stroke="#FB7185" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M21.7 10.3c.7 2.1 2.4 3.6 4.5 3.9" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M14.5 5v9.2a3.2 3.2 0 1 1-2.8-3.1" stroke="#F43F5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14.5 5c.6 1.9 2.2 3.2 4.1 3.5" stroke="#22D3EE" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
             <span>TikTok Ads</span>
           </div>
 
-          <!-- Google Apps Script SVG Icon -->
+          <!-- Google Apps Script Icon -->
           <div class="tool-tile">
-            <svg width="32" height="32" viewBox="0 0 36 36" fill="none">
-              <rect width="36" height="36" rx="8" fill="#0F2942" stroke="#60A5FA" stroke-width="1.6"/>
-              <polyline points="14 13 9 18 14 23" stroke="#38BDF8" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-              <polyline points="22 13 27 18 22 23" stroke="#FBBF24" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="19.5" y1="11.5" x2="16.5" y2="24.5" stroke="#E2E8F0" stroke-width="1.9" stroke-linecap="round"/>
-            </svg>
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <polyline points="9 8 4.5 12 9 16" stroke="#93C5FD" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="15 8 19.5 12 15 16" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="13.2" y1="6.5" x2="10.8" y2="17.5" stroke="#E2E8F0" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
             <span>Apps Script</span>
           </div>
         </div>
@@ -294,11 +341,17 @@
         <div class="section-top" style="margin-bottom: 14px;"><div class="section-label">Certifications &amp; Education</div></div>
         <div class="cert-list">
           <a href="https://drive.google.com/drive/folders/1o5Ndpp5zYLP4bVt7DtKgJe4jErwlCjMk?usp=sharing" target="_blank" rel="noopener" class="cert-item">
-            <div class="cert-badge">S1</div>
+            <div class="cert-badge">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#93C5FD" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <span>S1</span>
+            </div>
             <div><strong>S1 Teknik Informatika — IPK 3.21</strong><span>Universitas Stikubank Semarang • Lihat Arsip Sertifikat ↗</span></div>
           </a>
           <a href="https://drive.google.com/drive/folders/1o5Ndpp5zYLP4bVt7DtKgJe4jErwlCjMk?usp=sharing" target="_blank" rel="noopener" class="cert-item">
-            <div class="cert-badge" id="badgeCertsCount">24+</div>
+            <div class="cert-badge">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FCD34D" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span id="badgeCertsCount">24+</span>
+            </div>
             <div><strong>Cybersecurity, IoT &amp; EnglishScore / TOEFL</strong><span>Sertifikat Pelatihan Terverifikasi di Google Drive ↗</span></div>
           </a>
         </div>

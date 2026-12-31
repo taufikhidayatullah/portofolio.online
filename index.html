@@ -1,456 +1,954 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Taufik Hidayatullah — Digital Marketer &amp; Creative Content</title>
-  <link href="https://googleapis.com" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=17" />
-  <script src="https://jsdelivr.net"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taufik Hidayatullah — Digital Marketer, Creative Designer &amp; Data Specialist</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338bdf8'/%3E%3Cstop offset='100%25' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23090b0f'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Cpath d='M13 20h18v5h-6.5v19h-5V25H13v-5zm21 0h5v9.5h8V20h5v24h-5v-9.5h-8V44h-5V20z' fill='%23f8fafc'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=9">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
-  <div class="ambient-bg"><div class="ambient-orb orb-1"></div><div class="ambient-orb orb-2"></div><div class="ambient-grid"></div></div>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a href="#home" class="brand-mark">
-        <span class="brand-monogram"><svg width="36" height="36" viewBox="0 0 40 40" fill="none"><rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="#0d1424" stroke="#38bdf8" stroke-width="1.6"/><path d="M9.5 14H19.5M14.5 14V26.5M22.5 14V26.5M30.5 14V26.5M22.5 20.2H30.5" stroke="#bae6fd" stroke-width="2.4" stroke-linecap="round"/></svg></span>
-        <span class="brand-text">TAUFIK<span>.H</span></span>
+
+  <!-- ================= HEADER & NAVIGASI ================= -->
+  <header>
+    <div class="container nav-bar">
+      <a href="#home" class="brand-logo-link" aria-label="Taufik Hidayatullah Home">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="thBrandGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="55%" stop-color="#818cf8"/>
+              <stop offset="100%" stop-color="#f8fafc"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="60" height="60" rx="15" fill="#10131a" stroke="url(#thBrandGrad)" stroke-width="2.6"/>
+          <path d="M13 20H31V25H24.5V44H19.5V25H13V20ZM34 20H39V29.5H47V20H52V44H47V34.5H39V44H34V20Z" fill="#f8fafc"/>
+        </svg>
+        <span class="brand-text-sub">TAUFIK.H</span>
       </a>
-      <nav class="nav-links"><a href="#home">Home</a><a href="#work">Work</a><a href="#capabilities">Capabilities</a><a href="#content-engine">Content Engine</a><a href="#contact">Contact</a></nav>
-      <a id="navWaBtn" href="#" target="_blank" rel="noopener" class="btn-nav">Let's Talk ↗</a>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="active-link">Home</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#capabilities">Capabilities</a></li>
+        <li><a href="#content-engine">Content Engine</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="https://wa.me/6285174447534" target="_blank" rel="noopener" class="btn-pill-white">
+        Let's Talk <span>&#8599;</span>
+      </a>
     </div>
   </header>
-  <main>
-    <section id="home" class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-copy reveal-up">
-          <div class="status-pill"><span class="pulse-dot"></span> Available for Digital Marketing &amp; Creative Roles</div>
-          <h1 class="hero-title"><span class="gradient-metallic">DIGITAL MARKETER</span></h1>
-          <p class="hero-desc">I'm <strong>Taufik Hidayatullah</strong> — blending data-driven Meta &amp; TikTok advertising, visual branding, and automated multi-page content publishing into measurable audience growth.</p>
-          <div class="hero-actions">
-            <a href="#work" class="btn-primary">View My Work ↗</a>
-            <a id="heroCvBtn" href="#" target="_blank" rel="noopener" class="btn-secondary">Download Resume ↓</a>
-            <a id="heroLiBtn" href="#" target="_blank" rel="noopener" class="btn-ghost">LINKEDIN PROFILE ↗</a>
-          </div>
-        </div>
-        <div class="hero-visual reveal-up">
-          <div class="portrait-frame"><img id="heroPortraitImg" src="" alt="Taufik Hidayatullah" class="portrait-img" /><div class="portrait-vignette"></div></div>
-        </div>
-      </div>
-      <div class="container">
-        <div class="kpi-strip reveal-up">
-          <div class="kpi-item"><div class="kpi-num gradient-sky">S1</div><div class="kpi-label">Informatics Engineering (GPA 3.21)</div></div>
-          <div class="kpi-item"><div class="kpi-num gradient-sky"><span id="statDesignsCount">25</span>+</div><div class="kpi-label">Creative Designs &amp; Ad Assets</div></div>
-          <div class="kpi-item"><div class="kpi-num gradient-sky"><span id="statCertsCount">24</span>+</div><div class="kpi-label">Verified Digital &amp; IT Certificates</div></div>
-          <div class="kpi-item"><div class="kpi-num gradient-sky">6 Accounts</div><div class="kpi-label">Automated FB &amp; IG Ecosystems</div></div>
-        </div>
-      </div>
-    </section>
-    <section id="work" class="section-block">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="section-eyebrow">PORTFOLIO HIGHLIGHTS</span>
-          <h2 class="section-title">Featured Work</h2>
-          <p class="section-sub">Visual branding, automated publishing pipelines, and multi-niche social media growth.</p>
-        </div>
-        <div class="work-grid">
-          <article class="work-card reveal-up">
-            <div class="work-preview preview-engine">
-              <div class="preview-badge">Graph API v21 • Auto-Sync</div>
-              <div class="preview-visual-row"><span class="node-chip">Sheets</span><span class="node-arrow">→</span><span class="node-chip">Apps Script</span><span class="node-arrow">→</span><span class="node-chip active">6 Accounts</span></div>
-              <div class="preview-caption">5 FB Pages + IG Business <strong>Active 24/7</strong></div>
-            </div>
-            <div class="work-body">
-              <span class="work-tag">AUTOMATION SYSTEM</span>
-              <h3>Smart Content Engine</h3>
-              <p>Automated scheduling pipeline linking Google Sheets, visual templates, and Meta Graph API.</p>
-              <a href="#content-engine" class="work-link">Explore Live Architecture ↗</a>
-            </div>
-          </article>
-          <article class="work-card reveal-up">
-            <div class="work-preview preview-design">
-              <div class="preview-badge">Photoshop • Canva</div>
-              <div class="preview-visual-row"><span class="tool-pill ps">Ps</span><span class="tool-pill cv">Canva</span></div>
-              <div class="preview-caption"><strong>Ad Creatives &amp; Brand Identity</strong></div>
-            </div>
-            <div class="work-body">
-              <span class="work-tag">VISUAL BRANDING</span>
-              <h3>Creative Design Gallery</h3>
-              <p>Promotional posters, catalog banners, and carousel systems crafted in Photoshop &amp; Canva.</p>
-              <a id="workDesignBtn" href="#" target="_blank" rel="noopener" class="work-link">Open Design Gallery ↗</a>
-            </div>
-          </article>
-          <article class="work-card reveal-up">
-            <div class="work-preview preview-pages">
-              <div class="preview-badge">Multi-Niche Communities</div>
-              <div class="page-pills-wrap" id="workPagePills"></div>
-            </div>
-            <div class="work-body">
-              <span class="work-tag">AUDIENCE BUILDING</span>
-              <h3>Live Social Ecosystems</h3>
-              <p>Scaled five Facebook communities and Instagram commerce channels with tailored content pillars.</p>
-              <a href="#content-engine" class="work-link">View Live Analytics ↗</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <section id="capabilities" class="section-block">
-      <div class="container two-col-split">
-        <div class="reveal-up">
-          <div class="section-head compact"><span class="section-eyebrow">EXPERTISE</span><h2 class="section-title">Core Capabilities</h2></div>
-          <div class="cap-list">
-            <div class="cap-card"><div class="cap-icon">📈</div><div><h4>Performance Ads (Meta &amp; TikTok)</h4><p>Campaign structure, audience targeting, budget optimization, and ROAS reporting.</p></div></div>
-            <div class="cap-card"><div class="cap-icon">🎨</div><div><h4>Graphic Design &amp; Visual Storytelling</h4><p>Scroll-stopping ad visuals and brand assets built in Adobe Photoshop and Canva.</p></div></div>
-            <div class="cap-card"><div class="cap-icon">⚙️</div><div><h4>Data &amp; Workflow Automation</h4><p>Spreadsheet modeling, KPI dashboards, and Google Apps Script API integrations.</p></div></div>
+  <!-- ================= HERO SECTION ================= -->
+  <section id="home" class="hero-section">
+    <div class="hero-glow-orb"></div>
+    <div class="container hero-layout">
+      <div class="hero-left">
+        <div class="hero-kicker">
+          <span class="kicker-dot"></span>
+          <span>Taufik Hidayatullah &bull; S1 Teknik Informatika</span>
+        </div>
+
+        <h1 class="hero-mega-title">
+          <span>DIGITAL<br>MARKETER</span>
+        </h1>
+
+        <p class="hero-subtext">
+          Spesialis Digital Marketing, Creative Design, dan Data Processing berbasis analisis terukur. Berpengalaman mengelola performa Meta &amp; TikTok Ads, visual branding, pelaporan data sistematis, serta sistem distribusi konten otomatis lintas platform.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#work" class="btn-square-light">View My Work &#8599;</a>
+          <a href="https://drive.google.com/file/d/1MRGln-VbLCxH9sG_LtB8hfsQZ1uoRfwD/view?usp=sharing" target="_blank" rel="noopener" class="btn-ghost-link">
+            Download Resume &#8595;
+          </a>
+          <a href="https://www.linkedin.com/in/taufikhid23" target="_blank" rel="noopener" class="btn-ghost-link">
+            LinkedIn &#8599;
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-portrait-box">
+          <img
+            src="https://lh3.googleusercontent.com/d/1ES7kc4ESI89jOzFMP7ycjnp6HZFCFySK"
+            onerror="this.onerror=null;this.src='https://drive.google.com/thumbnail?id=1ES7kc4ESI89jOzFMP7ycjnp6HZFCFySK&sz=w1000';"
+            referrerpolicy="no-referrer"
+            alt="Taufik Hidayatullah">
+        </div>
+
+        <div class="hero-availability">
+          <small>Status Ketersediaan</small>
+          <strong>Open for Opportunities</strong>
+          <a href="https://wa.me/6285174447534" target="_blank" rel="noopener">Direct WhatsApp &#8599;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="stats-strip reveal-item">
+        <div class="stat-box">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <div class="stat-value">S1</div>
+          <div class="stat-caption">Teknik Informatika (IPK 3.21)</div>
+        </div>
+        <div class="stat-box">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+          <div class="stat-value" id="statDesignsCount">25+</div>
+          <div class="stat-caption">Desain Visual &amp; Kampanye Iklan</div>
+        </div>
+        <div class="stat-box">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          <div class="stat-value" id="statCertsCount">24+</div>
+          <div class="stat-caption">Sertifikat IT, Keamanan &amp; TOEFL</div>
+        </div>
+        <div class="stat-box">
+          <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+          <div class="stat-value">6 Akun</div>
+          <div class="stat-caption">Ekosistem Konten Aktif (FB &amp; IG)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURED WORK & PORTFOLIO ================= -->
+  <section id="work" class="section-block reveal-item">
+    <div class="container">
+      <div class="section-top">
+        <div class="section-label">Featured Work &amp; Portfolio</div>
+        <a href="https://drive.google.com/drive/folders/10MF3H-W0hrGtiiCuD5NfR0N_B2oTo3iR?usp=sharing" target="_blank" rel="noopener" class="section-explore">
+          Buka Semua Karya di Google Drive &#8594;
+        </a>
+      </div>
+
+      <div class="work-grid-3">
+        <!-- Card 1 -->
+        <article class="work-card">
+          <div class="design-showcase">
+            <div class="design-orb"></div>
+            <div class="ui-topbar" style="position:relative;z-index:2;margin-bottom:0">
+              <div class="ui-dots"><span></span><span></span><span></span></div>
+              <span class="ui-chip">Photoshop &amp; Canva</span>
+            </div>
+            <div class="design-layers">
+              <div class="layer-pill">01 &bull; Banner Promosi &amp; Katalog Produk</div>
+              <div class="layer-pill">02 &bull; Konten Edukasi &amp; Kuliner Harian</div>
+              <div class="layer-pill">03 &bull; Visual Iklan Meta &amp; TikTok Ads</div>
+            </div>
+          </div>
+
+          <div class="work-card-footer">
+            <div>
+              <h3>Creative Design &amp; Visual Brand</h3>
+              <div class="work-meta">Koleksi Aset Grafis &bull; Google Drive</div>
+            </div>
+            <a href="https://drive.google.com/drive/folders/10MF3H-W0hrGtiiCuD5NfR0N_B2oTo3iR?usp=sharing" target="_blank" rel="noopener" class="circle-arrow" aria-label="Buka Galeri Desain">&#8599;</a>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="work-card">
+          <div class="ui-mockup">
+            <div class="ui-topbar">
+              <div class="ui-dots"><span></span><span></span><span></span></div>
+              <span class="ui-chip">Apps Script + Sheets</span>
+            </div>
+            <div class="ui-metric-big">6-Account Auto Sync</div>
+            <div class="ui-metric-sub">Penjadwalan &amp; Publikasi Terintegrasi</div>
+            <div class="ui-bars">
+              <div style="height:42%"></div>
+              <div style="height:64%"></div>
+              <div style="height:56%"></div>
+              <div style="height:82%"></div>
+              <div style="height:95%"></div>
+            </div>
+            <div class="ui-list-mini">
+              <div class="ui-list-item"><span><i class="status-dot"></i>Spreadsheet Database</span><span>Ready</span></div>
+              <div class="ui-list-item"><span><i class="status-dot"></i>Meta Graph API v21.0</span><span>Connected</span></div>
+            </div>
+          </div>
+
+          <div class="work-card-footer">
+            <div>
+              <h3>Smart Content Publishing Engine</h3>
+              <div class="work-meta">Arsitektur Otomasi &amp; Kode Sumber</div>
+            </div>
+            <a href="https://drive.google.com/drive/folders/1uBo3A8LcZ2eheaqSatLZpJnpHxXg-Vs4?usp=sharing" target="_blank" rel="noopener" class="circle-arrow" aria-label="Buka Folder Sistem">&#8599;</a>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="work-card">
+          <div class="social-stack">
+            <div class="phone-card">
+              <div class="ring-gauge">100%</div>
+              <div class="phone-meta">
+                <strong>Live Ecosystem</strong>
+                <span>5 FB Page + 1 IG</span>
+              </div>
+            </div>
+            <div class="phone-card">
+              <div class="page-mini-links">
+                <a href="https://www.facebook.com/barangmurah.co/" target="_blank" rel="noopener"><span>Spill Barang Murah</span><span>&#8599;</span></a>
+                <a href="https://www.facebook.com/flashkabar/" target="_blank" rel="noopener"><span>Flash Kabar</span><span>&#8599;</span></a>
+                <a href="https://www.facebook.com/WarisanAdatNusantara/" target="_blank" rel="noopener"><span>Warisan Adat</span><span>&#8599;</span></a>
+                <a href="https://www.facebook.com/pulangkampunggg/" target="_blank" rel="noopener"><span>Pulang Kampung</span><span>&#8599;</span></a>
+                <a href="https://www.facebook.com/dapurummahkita/" target="_blank" rel="noopener"><span>Dapur Ummah Kita</span><span>&#8599;</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="work-card-footer">
+            <div>
+              <h3>Live Managed Media Pages</h3>
+              <div class="work-meta">Portofolio Halaman Sosial Media Aktif</div>
+            </div>
+            <a href="#content-engine" class="circle-arrow" aria-label="Lihat Grafik Live">&#8599;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CAPABILITIES, TOOLS & CERTIFICATIONS ================= -->
+  <section id="capabilities" class="section-block reveal-item">
+    <div class="container split-grid">
+      <div>
+        <div class="section-top">
+          <div class="section-label">Core Capabilities &amp; Experience</div>
+        </div>
+
+        <div class="cap-grid-2">
+          <div class="cap-box">
+            <div class="cap-icon-frame">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+            </div>
+            <div>
+              <h4>Performance Advertising</h4>
+              <p>Perencanaan, eksekusi, dan optimasi kampanye iklan berbayar di Meta Ads (Facebook/Instagram) serta TikTok Ads.</p>
+            </div>
+          </div>
+
+          <div class="cap-box">
+            <div class="cap-icon-frame">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+            </div>
+            <div>
+              <h4>Graphic &amp; Visual Design</h4>
+              <p>Pembuatan materi promosi, banner produk, identitas visual halaman, dan desain konten sosial media dengan Photoshop &amp; Canva.</p>
+            </div>
+          </div>
+
+          <div class="cap-box">
+            <div class="cap-icon-frame">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <div>
+              <h4>Data Processing &amp; Reporting</h4>
+              <p>Pengolahan database terstruktur, validasi laporan harian/bulanan, serta penyusunan dashboard metrik menggunakan Excel &amp; Google Sheets.</p>
+            </div>
+          </div>
+
+          <div class="cap-box">
+            <div class="cap-icon-frame">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div>
+              <h4>Workflow &amp; Content Automation</h4>
+              <p>Pengembangan skrip otomatisasi berbasis Google Apps Script &amp; Graph API untuk distribusi konten terjadwal dan pelaporan otomatis.</p>
+            </div>
           </div>
         </div>
-        <div class="reveal-up">
-          <div class="section-head compact"><span class="section-eyebrow">STACK &amp; CREDENTIALS</span><h2 class="section-title">Tools &amp; Education</h2></div>
-          <div class="tools-grid-clean" id="toolsStackGrid"></div>
-          <div class="cred-stack">
-            <a id="credEduBtn" href="#" target="_blank" rel="noopener" class="cred-card">
-              <div class="cred-icon-badge edu-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3L2 8L12 13L22 8L12 3Z" stroke="#38BDF8" stroke-width="1.8"/><path d="M6 10.5V16C6 17.7 8.7 19 12 19C15.3 19 18 17.7 18 16V10.5" stroke="#38BDF8" stroke-width="1.8"/></svg></div>
-              <div class="cred-info"><h4>S1 Teknik Informatika — IPK 3.21</h4><p>Universitas Stikubank Semarang • Lihat Arsip Ijazah ↗</p></div>
+      </div>
+
+      <div>
+        <div class="section-top">
+          <div class="section-label">Tools &amp; Technologies</div>
+        </div>
+
+        <div class="tools-grid-3">
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="2" y="2" width="20" height="20" rx="5" fill="#001E36" stroke="#31A8FF" stroke-width="1.5"/>
+                <text x="12" y="15.5" text-anchor="middle" fill="#31A8FF" font-family="Outfit, sans-serif" font-weight="800" font-size="10.5">Ps</text>
+              </svg>
+            </div>
+            <span>Photoshop</span>
+          </div>
+
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="10" fill="#00C4CC" fill-opacity="0.18" stroke="#00C4CC" stroke-width="1.5"/>
+                <path d="M14.8 9.2a4 4 0 1 0 0 5.6" stroke="#7D2AE8" stroke-width="2.2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>Canva</span>
+          </div>
+
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="3" width="18" height="18" rx="4" fill="#107C41" fill-opacity="0.22" stroke="#33C481" stroke-width="1.5"/>
+                <path d="M8 8h8M8 12h8M8 16h5M12 8v8" stroke="#33C481" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>Excel / Sheets</span>
+          </div>
+
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M7.5 16.5c-2.2 0-3.5-1.5-3.5-3.5 0-2.7 2.2-5.5 4.6-5.5 1.7 0 2.8 1.2 3.4 2.3.6-1.1 1.7-2.3 3.4-2.3 2.4 0 4.6 2.8 4.6 5.5 0 2-1.3 3.5-3.5 3.5-1.5 0-2.6-.9-4.5-3.6-1.9 2.7-3 3.6-4.5 3.6z" stroke="#0081FB" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <span>Meta Ads</span>
+          </div>
+
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M14 4v10.2a3.2 3.2 0 1 1-2.5-3.1" stroke="#25F4EE" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14 4c.4 2.2 2 3.8 4.2 4.1" stroke="#FE2C55" stroke-width="1.9" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>TikTok Ads</span>
+          </div>
+
+          <div class="tool-tile">
+            <div class="tool-svg-wrap">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <polyline points="8 8 4 12 8 16" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <polyline points="16 8 20 12 16 16" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <line x1="13" y1="6" x2="11" y2="18" stroke="#E2E8F0" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span>Apps Script</span>
+          </div>
+        </div>
+
+        <div class="section-top" style="margin-bottom:14px">
+          <div class="section-label">Education &amp; Certifications</div>
+        </div>
+
+        <div class="cert-list">
+          <a href="https://drive.google.com/drive/folders/1o5Ndpp5zYLP4bVt7DtKgJe4jErwlCjMk?usp=sharing" target="_blank" rel="noopener" class="cert-item">
+            <div class="cert-icon-clean">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.9"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <strong>S1 Teknik Informatika &mdash; IPK 3.21</strong>
+              <span>Universitas Stikubank Semarang &bull; Lihat Arsip Ijazah &#8599;</span>
+            </div>
+          </a>
+
+          <a href="https://drive.google.com/drive/folders/1o5Ndpp5zYLP4bVt7DtKgJe4jErwlCjMk?usp=sharing" target="_blank" rel="noopener" class="cert-item">
+            <div class="cert-icon-clean">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="1.9"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <div>
+              <strong>24+ Sertifikat Kompetensi Terverifikasi</strong>
+              <span>Cybersecurity, IoT, Digital Skills &amp; TOEFL &bull; Buka Drive &#8599;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SMART CONTENT ENGINE & LIVE INSIGHTS ================= -->
+  <section id="content-engine" class="section-block reveal-item">
+    <div class="container">
+      <div class="section-top">
+        <div class="section-label">
+          Smart Content Engine &amp; Live Insights
+          <span class="live-badge"><span class="live-pulse"></span>AUTO-SYNC 24/7</span>
+        </div>
+        <a href="https://drive.google.com/drive/folders/1uBo3A8LcZ2eheaqSatLZpJnpHxXg-Vs4?usp=sharing" target="_blank" rel="noopener" class="section-explore">
+          Arsip Dokumentasi &#8594;
+        </a>
+      </div>
+
+      <!-- 5-Step Animated Architecture -->
+      <div class="autopost-wrapper">
+        <div class="pipeline-grid">
+          <div class="pipe-node">
+            <div class="pipe-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <div class="pipe-step-tag">01 &bull; Content Hub</div>
+            <h4>Database Sheets</h4>
+            <p>Materi produk, berita, caption, dan link afiliasi terstruktur rapi di spreadsheet.</p>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+            </div>
+            <div class="pipe-step-tag">02 &bull; Auto Visual</div>
+            <h4>Visual Generator</h4>
+            <p>Merakit aset gambar promosi dan kartu berita secara otomatis sesuai identitas halaman.</p>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </div>
+            <div class="pipe-step-tag">03 &bull; Scheduler</div>
+            <h4>Apps Script Engine</h4>
+            <p>Menjalankan antrean jadwal tayang dan menghubungkan token masing-masing halaman.</p>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </div>
+            <div class="pipe-step-tag">04 &bull; Distribution</div>
+            <h4>Multi-Channel Publishing</h4>
+            <p>Terbit serentak ke 5 Facebook Page &amp; Instagram Bisnis lengkap dengan Auto-DM link produk.</p>
+          </div>
+
+          <div class="pipe-node">
+            <div class="pipe-icon-box">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div class="pipe-step-tag">05 &bull; Live Metrics</div>
+            <h4>Realtime Analytics</h4>
+            <p>Menarik statistik jangkauan &amp; interaksi tiap akun langsung ke grafik dashboard.</p>
+          </div>
+        </div>
+
+        <div class="data-stream-track">
+          <div class="data-stream-packet"></div>
+        </div>
+      </div>
+
+      <!-- Real-time Analytics Panel -->
+      <div class="analytics-panel">
+        <div class="analytics-header">
+          <div class="analytics-title">
+            <h3>Pertumbuhan &amp; Jangkauan Media Sosial</h3>
+            <p id="syncStatusText">Menghubungkan ke Meta Graph API &amp; Google Drive...</p>
+          </div>
+
+          <div class="page-filter-tabs">
+            <button type="button" class="tab-btn active" onclick="switchFbPage('all', this)">Semua (6 Akun)</button>
+            <button type="button" class="tab-btn" onclick="switchFbPage('spill', this)">Spill Barang Murah (FB &amp; IG)</button>
+            <button type="button" class="tab-btn" onclick="switchFbPage('flash', this)">Flash Kabar</button>
+            <button type="button" class="tab-btn" onclick="switchFbPage('warisan', this)">Warisan Adat</button>
+            <button type="button" class="tab-btn" onclick="switchFbPage('pulang', this)">Pulang Kampung</button>
+            <button type="button" class="tab-btn" onclick="switchFbPage('dapur', this)">Dapur Ummah</button>
+          </div>
+        </div>
+
+        <!-- Standard Single-View Mode (Semua 6 Akun + 4 Halaman Lainnya) -->
+        <div id="standardAnalyticsView">
+          <div class="kpi-row-4">
+            <div class="kpi-card">
+              <small>Total Jangkauan (Reach)</small>
+              <strong id="kpiReach">-</strong>
+              <span id="kpiReachTrend">Memuat data...</span>
+            </div>
+            <div class="kpi-card">
+              <small>Total Interaksi (Engagement)</small>
+              <strong id="kpiEngage">-</strong>
+              <span id="kpiEngageTrend">Memuat data...</span>
+            </div>
+            <div class="kpi-card">
+              <small>Pertumbuhan Pengikut</small>
+              <strong id="kpiFollowers">-</strong>
+              <span id="kpiFollowersTrend">Memuat data...</span>
+            </div>
+            <div class="kpi-card">
+              <small>Konten Terjadwal</small>
+              <strong id="kpiPosts">-</strong>
+              <span>100% Otomatis</span>
+            </div>
+          </div>
+
+          <!-- Grid Utama: Grafik Garis Tren (Kiri) + Grafik Lingkaran 6 Akun Real-Time (Kanan pada Tab Semua) -->
+          <div id="allChartsLayout" class="all-charts-layout with-donut">
+            <div class="chart-canvas-box">
+              <canvas id="fbGrowthChart"></canvas>
+            </div>
+
+            <div id="all6DonutPanel" class="donut-panel-card">
+              <div class="donut-panel-head">
+                <h4>Proporsi 6 Akun Aktif</h4>
+                <span>Live Sync</span>
+              </div>
+              <div class="donut-canvas-wrap">
+                <canvas id="all6DonutChart"></canvas>
+              </div>
+              <div id="donutLegendList" class="donut-legend-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spill Barang Murah Dual-Platform View (Facebook Page + Instagram Business + Studio Button) -->
+        <div id="spillDualView" class="dual-charts-wrapper">
+          <div class="spill-studio-bar">
+            <div>
+              <h4>Spill Barang Murah &mdash; Dual Platform Analytics (Facebook &amp; Instagram)</h4>
+              <p>Kelola input katalog produk, poster otomatis, antrean jadwal, dan Auto-DM langsung lewat Studio</p>
+            </div>
+            <a href="https://script.google.com/macros/s/AKfycbzlP3UalFsYBFexOvhsi7jSPa4OYMqIjyYokwClYrkIK4UYwq28BTz6wWHO5N7u7CTr/exec" target="_blank" rel="noopener" class="btn-webapp-launch">
+              + Input Konten di AutoPost Studio &#8599;
             </a>
-            <a id="credCertBtn" href="#" target="_blank" rel="noopener" class="cred-card">
-              <div class="cred-icon-badge cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="5.5" stroke="#FBBF24" stroke-width="1.8"/><path d="M8.5 13.8L7 21L12 18.5L17 21L15.5 13.8" stroke="#FBBF24" stroke-width="1.8"/></svg></div>
-              <div class="cred-info"><h4>24+ Sertifikat Terverifikasi</h4><p>Cybersecurity, IoT &amp; EnglishScore / TOEFL • Buka Drive ↗</p></div>
-            </a>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <section id="content-engine" class="section-block engine-section">
-      <div class="container">
-        <div class="section-head reveal-up">
-          <span class="section-eyebrow">AUTOMATED PUBLISHING PIPELINE</span>
-          <h2 class="section-title">Smart Content Engine &amp; Live Insights</h2>
-          <p class="section-sub" id="syncStatusText">Menghubungkan data langsung ke Graph API &amp; Google Drive...</p>
-        </div>
-        <div class="pipeline-flow reveal-up">
-          <div class="pipe-node step-1"><div class="pipe-icon">📊</div><h5>1. Content Bank</h5><p>Kurasi ide di Google Sheets</p></div>
-          <div class="pipe-connector"><span class="data-packet"></span></div>
-          <div class="pipe-node step-2"><div class="pipe-icon">🖼️</div><h5>2. Visual Render</h5><p>Render gambar &amp; watermark</p></div>
-          <div class="pipe-connector"><span class="data-packet"></span></div>
-          <div class="pipe-node step-3"><div class="pipe-icon">⚡</div><h5>3. Apps Script</h5><p>Jadwal pintar &amp; rotasi token</p></div>
-          <div class="pipe-connector"><span class="data-packet"></span></div>
-          <div class="pipe-node step-4"><div class="pipe-icon">🚀</div><h5>4. Multi-Publish</h5><p>Tayang ke 5 FB &amp; IG Business</p></div>
-          <div class="pipe-connector"><span class="data-packet"></span></div>
-          <div class="pipe-node step-5"><div class="pipe-icon">📡</div><h5>5. Live Insights</h5><p>Sinkronisasi jangkauan otomatis</p></div>
-        </div>
-        <div class="filter-bar reveal-up">
-          <button class="filter-btn active" data-page="all">Semua (6 Akun)</button>
-          <button class="filter-btn" data-page="spill">Spill Barang Murah</button>
-          <button class="filter-btn" data-page="flash">Flash Kabar</button>
-          <button class="filter-btn" data-page="warisan">Warisan Adat</button>
-          <button class="filter-btn" data-page="pulang">Pulang Kampung</button>
-          <button class="filter-btn" data-page="dapur">Dapur Ummah</button>
-        </div>
+          <div class="dual-charts-grid">
+            <!-- Left: Facebook Page Chart -->
+            <div class="platform-chart-card fb-card">
+              <div class="platform-chart-head">
+                <div class="platform-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#38bdf8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                  <span>Grafik Facebook Page</span>
+                </div>
+                <a href="https://www.facebook.com/barangmurah.co/" target="_blank" rel="noopener" style="font-size:11.5px;color:#38bdf8;text-decoration:none;font-weight:600">barangmurah.co &#8599;</a>
+              </div>
+              <div class="platform-sub-metrics">
+                <div><small>Jangkauan FB</small><strong id="spillFbReach">-</strong></div>
+                <div><small>Interaksi FB</small><strong id="spillFbEngage">-</strong></div>
+                <div><small>Pengikut / Post</small><strong id="spillFbFollowers">-</strong></div>
+              </div>
+              <div class="dual-canvas-box">
+                <canvas id="spillFbChart"></canvas>
+              </div>
+            </div>
 
-        <div id="spillStudioBar" class="spill-studio-bar hidden">
-          <div><strong>Spill Barang Murah — FB &amp; IG</strong><p>Kelola jadwal &amp; katalog via AutoPost Studio.</p></div>
-          <a id="studioLaunchBtn" href="#" target="_blank" rel="noopener" class="btn-webapp-launch">+ Input Studio ↗</a>
-        </div>
-
-        <div class="metrics-row reveal-up">
-          <div class="metric-box"><span class="metric-label">Jangkauan</span><div class="metric-val" id="metricReach">0</div></div>
-          <div class="metric-box"><span class="metric-label">Interaksi</span><div class="metric-val" id="metricEngage">0</div></div>
-          <div class="metric-box"><span class="metric-label">Pengikut</span><div class="metric-val" id="metricFollowers">0</div></div>
-          <div class="metric-box"><span class="metric-label">Postingan</span><div class="metric-val" id="metricPosts">0</div></div>
-        </div>
-
-        <div id="allModeCharts" class="charts-two-col reveal-up">
-          <div class="chart-card-modern">
-            <div class="chart-card-head"><h4>Tren 6 Akun</h4><span class="chart-pill">Live</span></div>
-            <div class="chart-canvas-wrap"><canvas id="allLineCanvas"></canvas></div>
-          </div>
-          <div class="chart-card-modern">
-            <div class="chart-card-head"><h4>Distribusi 6 Akun</h4><span class="chart-pill">Sentuh</span></div>
-            <div class="neon-donut-stage">
-              <canvas id="accountsDonutCanvas"></canvas>
-              <div class="donut-center-overlay"><strong>6 Akun</strong><span>KURSOR</span></div>
+            <!-- Right: Instagram Business Chart -->
+            <div class="platform-chart-card ig-card">
+              <div class="platform-chart-head">
+                <div class="platform-badge">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f43f5e" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  <span>Grafik Instagram Business</span>
+                </div>
+                <span style="font-size:11.5px;color:#f43f5e;font-weight:600">Auto-DM Active</span>
+              </div>
+              <div class="platform-sub-metrics">
+                <div><small>Jangkauan IG</small><strong id="spillIgReach">-</strong></div>
+                <div><small>Interaksi IG</small><strong id="spillIgEngage">-</strong></div>
+                <div><small>Pengikut / Post</small><strong id="spillIgFollowers">-</strong></div>
+              </div>
+              <div class="dual-canvas-box">
+                <canvas id="spillIgChart"></canvas>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <div id="spillDualCharts" class="charts-two-col hidden reveal-up">
-          <div class="chart-card-modern">
-            <div class="chart-card-head"><h4>Facebook Page</h4><span class="chart-pill" id="spillFbMeta">0</span></div>
-            <div class="chart-canvas-wrap"><canvas id="spillFbCanvas"></canvas></div>
-          </div>
-          <div class="chart-card-modern">
-            <div class="chart-card-head"><h4>Instagram Business</h4><span class="chart-pill" id="spillIgMeta">0</span></div>
-            <div class="chart-canvas-wrap"><canvas id="spillIgCanvas"></canvas></div>
-          </div>
+  <!-- ================= WORK PROCESS & CTA BANNER ================= -->
+  <section id="contact" class="section-block reveal-item" style="border-bottom:none">
+    <div class="container">
+      <div class="section-top">
+        <div class="section-label">Work Process</div>
+      </div>
+
+      <div class="process-grid-5">
+        <div class="process-step">
+          <div class="step-num"><span>01.</span>Audit &amp; Riset</div>
+          <p>Analisis audiens, kompetitor, serta struktur data awal.</p>
+          <svg class="process-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
         </div>
-
-        <div id="singlePageChart" class="chart-card-modern hidden reveal-up">
-          <div class="chart-card-head"><h4 id="singleChartTitle">Analitik Halaman</h4><span class="chart-pill">Live</span></div>
-          <div class="chart-canvas-wrap"><canvas id="singleLineCanvas"></canvas></div>
+        <div class="process-step">
+          <div class="step-num"><span>02.</span>Strategi &amp; Konsep</div>
+          <p>Menyusun funnel kampanye, kalender konten, dan alur kerja.</p>
+          <svg class="process-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/></svg>
+        </div>
+        <div class="process-step">
+          <div class="step-num"><span>03.</span>Produksi Kreatif</div>
+          <p>Desain visual tajam dan copywriting persuasif siap tayang.</p>
+          <svg class="process-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
+        </div>
+        <div class="process-step">
+          <div class="step-num"><span>04.</span>Eksekusi &amp; Otomasi</div>
+          <p>Peluncuran iklan serta distribusi konten terjadwal.</p>
+          <svg class="process-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        </div>
+        <div class="process-step">
+          <div class="step-num"><span>05.</span>Evaluasi Data</div>
+          <p>Pelaporan metrik akurat dan optimasi berkelanjutan.</p>
+          <svg class="process-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
         </div>
       </div>
-    </section>
 
-    <section id="contact" class="section-block contact-section">
-      <div class="container">
-        <div class="contact-card reveal-up">
-          <span class="section-eyebrow">LET'S COLLABORATE</span>
-          <h2>Ready to scale your digital presence?</h2>
-          <div class="contact-links">
-            <a id="footWaBtn" href="#" target="_blank" rel="noopener" class="btn-primary">WhatsApp ↗</a>
-            <a id="footLiBtn" href="#" target="_blank" rel="noopener" class="btn-secondary">LinkedIn ↗</a>
-            <a id="footCvBtn" href="#" target="_blank" rel="noopener" class="btn-secondary">Resume PDF ↓</a>
-            <a id="footDriveBtn" href="#" target="_blank" rel="noopener" class="btn-secondary">Design Drive ↗</a>
-          </div>
+      <div class="cta-banner">
+        <div>
+          <h2>LET'S CREATE SOMETHING EXTRAORDINARY.</h2>
+        </div>
+
+        <div class="cta-middle">
+          <p>Siap berkolaborasi untuk kebutuhan Digital Marketing, Creative Design, maupun Data Processing secara penuh waktu maupun proyek.</p>
+          <a href="https://wa.me/6285174447534" target="_blank" rel="noopener" class="btn-square-light">
+            Chat via WhatsApp &#8599;
+          </a>
+        </div>
+
+        <div class="cta-contact-list">
+          <a href="https://wa.me/6285174447534" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            <span>Direct WhatsApp Message &#8599;</span>
+          </a>
+          <a href="https://www.linkedin.com/in/taufikhid23" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <span>LinkedIn: linkedin.com/in/taufikhid23 &#8599;</span>
+          </a>
+          <a href="https://drive.google.com/file/d/1MRGln-VbLCxH9sG_LtB8hfsQZ1uoRfwD/view?usp=sharing" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span>Curriculum Vitae (PDF) &#8599;</span>
+          </a>
+          <a href="https://drive.google.com/drive/folders/10MF3H-W0hrGtiiCuD5NfR0N_B2oTo3iR?usp=sharing" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            <span>Google Drive: Galeri Desain &#8599;</span>
+          </a>
+          <a href="https://drive.google.com/drive/folders/1o5Ndpp5zYLP4bVt7DtKgJe4jErwlCjMk?usp=sharing" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+            <span>Google Drive: Sertifikat &amp; Ijazah &#8599;</span>
+          </a>
         </div>
       </div>
-    </section>
-  </main>
-  <footer class="site-footer"><div class="container"><p>© 2026 Taufik Hidayatullah.</p></div></footer>
+
+      <footer>
+        <div>&copy; 2026 Taufik Hidayatullah &mdash; Jepara, Jawa Tengah</div>
+        <div class="footer-links">
+          <a href="https://www.facebook.com/barangmurah.co/" target="_blank" rel="noopener">Spill Barang Murah</a>
+          <a href="https://www.facebook.com/flashkabar/" target="_blank" rel="noopener">Flash Kabar</a>
+          <a href="https://www.facebook.com/WarisanAdatNusantara/" target="_blank" rel="noopener">Warisan Adat</a>
+          <a href="https://www.facebook.com/pulangkampunggg/" target="_blank" rel="noopener">Pulang Kampung</a>
+          <a href="https://www.facebook.com/dapurummahkita/" target="_blank" rel="noopener">Dapur Ummah</a>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <!-- ================= SCRIPT GRAFIK REALTIME & ANIMASI ================= -->
   <script>
-    const URLS = {
-      api: "https://google.com",
-      studio: "https://google.com",
-      photo: "https://google.com",
-      cv: "https://google.com",
-      design: "https://google.com",
-      cert: "https://google.com",
-      wa: "https://wa.me",
-      li: "https://linkedin.com"
-    };
-    const NEON = [
-      { b: "#00f5d4", bg: "rgba(0,245,212,0.85)" },
-      { b: "#ff2a85", bg: "rgba(255,42,133,0.85)" },
-      { b: "#facc15", bg: "rgba(250,204,21,0.85)" },
-      { b: "#10b981", bg: "rgba(16,185,129,0.85)" },
-      { b: "#a855f7", bg: "rgba(168,85,247,0.85)" },
-      { b: "#38bdf8", bg: "rgba(56,189,248,0.85)" }
-    ];
-    let payload = null, tab = "all", charts = {};
-    const fmt = n => Number(n || 0).toLocaleString("id-ID");
+    const APPS_SCRIPT_REALTIME_URL = "https://script.google.com/macros/s/AKfycbwtEaGaPoAjHj1scTo53nphuQybFipAXWCMsgRqHr9IFlg5nRJmEPITvUdmMdCOXElr/exec";
 
-    function initLinks() {
-      const img = document.getElementById("heroPortraitImg");
-      img.src = URLS.photo;
-      img.onerror = () => { img.onerror = null; img.src = "https://googleusercontent.com"; };
-      ["navWaBtn", "footWaBtn"].forEach(id => document.getElementById(id).href = URLS.wa);
-      ["heroCvBtn", "credEduBtn", "footCvBtn"].forEach(id => document.getElementById(id).href = URLS.cv);
-      ["heroLiBtn", "footLiBtn"].forEach(id => document.getElementById(id).href = URLS.li);
-      ["workDesignBtn", "footDriveBtn"].forEach(id => document.getElementById(id).href = URLS.design);
-      document.getElementById("credCertBtn").href = URLS.cert;
-      document.getElementById("studioLaunchBtn").href = URLS.studio;
-      const pages = [["Spill Barang Murah","barangmurah.co"],["Flash Kabar","flashkabar"],["Warisan Adat","WarisanAdatNusantara"],["Pulang Kampung","pulangkampunggg"],["Dapur Ummah","dapurummahkita"]];
-      document.getElementById("workPagePills").innerHTML = pages.map(p => `<a href="https://facebook.com{p[1]}/" target="_blank" rel="noopener">${p[0]} ↗</a>`).join("");
-      const tools = [["Ps","#31A8FF","Photoshop"],["Cv","#00C4CC","Canva"],["Xl","#22C55E","Excel / Sheets"],["Mt","#38BDF8","Meta Ads"],["Tk","#F43F5E","TikTok Ads"],["Gs","#60A5FA","Apps Script"]];
-      document.getElementById("toolsStackGrid").innerHTML = tools.map(t => `<div class="tool-tile"><div class="tool-svg-box"><strong style="color:${t[1]};font-family:Outfit,sans-serif;font-size:15px">${t[0]}</strong></div><span>${t[2]}</span></div>`).join("");
-    }
+    let activePageKey = 'all';
+    let fbMainChart = null;
+    let all6DonutChart = null;
+    let spillFbChart = null;
+    let spillIgChart = null;
 
-    function lineCfg(labels, r, e) {
-      return {
-        type: "line",
-        data: {
-          labels: labels || ["M1","M2","M3","M4","M5","M6"],
-          datasets: [
-            { label: "Jangkauan", data: r || [], borderColor: "#38bdf8", backgroundColor: "rgba(56,189,248,0.14)", borderWidth: 2.5, tension: 0.38, fill: true },
-            { label: "Interaksi", data: e || [], borderColor: "#a855f7", backgroundColor: "rgba(168,85,247,0.08)", borderWidth: 2.2, tension: 0.38, fill: true }
-          ]
+    let liveDataset = {
+      labels: ['26 Nov', '03 Dec', '10 Dec', '17 Dec', '24 Dec', '31 Dec'],
+      breakdown6: [
+        { name: 'Spill Barang Murah (FB)', platform: 'Facebook', reach: 266, engage: 16, followers: 19, posts: 53, color: '#38bdf8' },
+        { name: 'Spill Barang Murah (IG)', platform: 'Instagram', reach: 133, engage: 8, followers: 1, posts: 53, color: '#f43f5e' },
+        { name: 'Flash Kabar', platform: 'Facebook', reach: 180, engage: 12, followers: 8, posts: 25, color: '#f59e0b' },
+        { name: 'Warisan Adat Nusantara', platform: 'Facebook', reach: 820, engage: 95, followers: 14, posts: 65, color: '#10b981' },
+        { name: 'Pulang Kampung', platform: 'Facebook', reach: 420, engage: 45, followers: 9, posts: 42, color: '#818cf8' },
+        { name: 'Dapur Ummah Kita', platform: 'Facebook', reach: 690, engage: 78, followers: 12, posts: 52, color: '#ec4899' }
+      ],
+      all: {
+        reach: '2.509',
+        reachTrend: 'Data Resmi Meta Graph API (6 Akun)',
+        engage: '254',
+        engageTrend: 'Total Interaksi & Reaksi Aktual',
+        followers: '63 Pengikut',
+        followersTrend: '6 Akun Aktif (5 FB + 1 IG)',
+        posts: '290 Post',
+        reachSeries: [120, 240, 380, 520, 610, 639],
+        engageSeries: [10, 22, 35, 48, 64, 75]
+      },
+      spill: {
+        fbDetail: {
+          reach: '266',
+          engage: '16',
+          followers: '19 / 53p',
+          reachSeries: [14, 22, 30, 44, 68, 88],
+          engageSeries: [0, 1, 2, 3, 4, 6]
         },
-        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: "#cbd5e1" } } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { beginAtZero: true, ticks: { color: "#94a3b8" } } } }
+        igDetail: {
+          reach: '133',
+          engage: '8',
+          followers: '1 / 53p',
+          reachSeries: [8, 12, 18, 22, 33, 40],
+          engageSeries: [0, 0, 1, 1, 2, 4]
+        }
+      },
+      flash: { reach: '180', reachTrend: 'Data Resmi Graph API', engage: '12', engageTrend: 'Likes, Komen & Share', followers: '8 Pengikut', followersTrend: 'Flash Kabar', posts: '25 Post', reachSeries: [15, 22, 28, 32, 38, 45], engageSeries: [1, 1, 2, 2, 3, 3] },
+      warisan: { reach: '820', reachTrend: 'Data Resmi Graph API', engage: '95', engageTrend: 'Likes, Komen & Share', followers: '14 Pengikut', followersTrend: 'Warisan Adat Nusantara', posts: '65 Post', reachSeries: [60, 95, 130, 160, 180, 195], engageSeries: [5, 10, 14, 18, 22, 26] },
+      pulang: { reach: '420', reachTrend: 'Data Resmi Graph API', engage: '45', engageTrend: 'Likes, Komen & Share', followers: '9 Pengikut', followersTrend: 'Pulang Kampung', posts: '42 Post', reachSeries: [30, 50, 65, 80, 92, 103], engageSeries: [3, 5, 7, 8, 10, 12] },
+      dapur: { reach: '690', reachTrend: 'Data Resmi Graph API', engage: '78', engageTrend: 'Likes, Komen & Share', followers: '12 Pengikut', followersTrend: 'Dapur Ummah Kita', posts: '52 Post', reachSeries: [50, 75, 105, 135, 155, 170], engageSeries: [4, 8, 12, 15, 18, 21] }
+    };
+
+    function buildChartOptions(legendColor) {
+      return {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: {
+            labels: {
+              color: legendColor || '#cbd5e1',
+              font: { family: 'Plus Jakarta Sans', size: 11.5 }
+            }
+          }
+        },
+        scales: {
+          x: {
+            grid: { color: 'rgba(255,255,255,0.04)' },
+            ticks: { color: '#94a3b8', font: { size: 11 } }
+          },
+          y: {
+            beginAtZero: true,
+            grid: { color: 'rgba(255,255,255,0.05)' },
+            ticks: { color: '#94a3b8', font: { size: 11 } }
+          }
+        }
       };
     }
 
-    function render() {
-      if (!payload || !payload.pages) return;
-      const d = payload.pages[tab] || payload.pages.all;
-      document.getElementById("metricReach").textContent = fmt(d.reach);
-      document.getElementById("metricEngage").textContent = fmt(d.engagement);
-      document.getElementById("metricFollowers").textContent = fmt(d.followers);
-      document.getElementById("metricPosts").textContent = fmt(d.postsCount);
-      ["allModeCharts","spillDualCharts","singlePageChart","spillStudioBar"].forEach(id => document.getElementById(id).classList.add("hidden"));
-      Object.values(charts).forEach(c => c.destroy());
-      charts = {};
+    function renderAll6DonutChart() {
+      const items = liveDataset.breakdown6 || [];
+      const legendEl = document.getElementById('donutLegendList');
+      const canvas = document.getElementById('all6DonutChart');
+      if (!canvas || !items.length) return;
 
-      if (tab === "all") {
-        document.getElementById("allModeCharts").classList.remove("hidden");
-        charts.all = new Chart(document.getElementById("allLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
-        const items = payload.breakdown6 || [];
-        charts.donut = new Chart(document.getElementById("accountsDonutCanvas"), {
-          type: "doughnut",
-          data: {
-            labels: items.map(i => i.name),
-            datasets: [{ data: items.map(i => Math.max(Number(i.value || 1), 1)), backgroundColor: NEON.map(c => c.bg), borderColor: NEON.map(c => c.b), borderWidth: 2.5, hoverOffset: 10 }]
-          },
-          options: {
-            responsive: true, maintainAspectRatio: false, cutout: "66%",
-            plugins: {
-              legend: { display: false },
-              tooltip: { callbacks: { label: ctx => { const a = items[ctx.dataIndex] || {}; return [` Kontribusi: ${a.percent || 0}%`, ` Jangkauan: ${fmt(a.reach)}`, ` Interaksi: ${fmt(a.engagement)}`, ` ${fmt(a.followers)} Pengikut • ${fmt(a.postsCount)} Post`]; } } }
+      const labels = items.map(it => it.name);
+      const values = items.map(it => Math.max(Number(it.reach || 0) + Number(it.engage || 0) + Number(it.posts || 0), 1));
+      const colors = items.map(it => it.color || '#38bdf8');
+      const totalMetric = values.reduce((a, b) => a + b, 0) || 1;
+
+      if (legendEl) {
+        legendEl.innerHTML = items.map((it, idx) => {
+          const pct = Math.round((values[idx] / totalMetric) * 100);
+          return `
+            <div class="donut-legend-item" title="${it.name}: ${it.reach} jangkauan, ${it.engage} interaksi, ${it.posts} post">
+              <span class="donut-legend-left">
+                <span class="donut-dot" style="background:${colors[idx]}"></span>
+                <span style="overflow:hidden;text-overflow:ellipsis">${it.name.replace(' Nusantara', '').replace(' Kita', '')}</span>
+              </span>
+              <strong style="color:#ffffff;font-family:Outfit,sans-serif">${pct}%</strong>
+            </div>
+          `;
+        }).join('');
+      }
+
+      if (all6DonutChart) all6DonutChart.destroy();
+      all6DonutChart = new Chart(canvas.getContext('2d'), {
+        type: 'doughnut',
+        data: {
+          labels: labels,
+          datasets: [{
+            data: values,
+            backgroundColor: colors,
+            borderColor: '#131720',
+            borderWidth: 3,
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '66%',
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: function(ctx) {
+                  const item = items[ctx.dataIndex];
+                  if (!item) return ctx.label;
+                  return ' ' + item.name + ': ' + Number(item.reach).toLocaleString('id-ID') + ' Reach | ' + item.posts + ' Post';
+                }
+              }
             }
           }
+        }
+      });
+    }
+
+    function renderAnalyticsView(key) {
+      const stdView = document.getElementById('standardAnalyticsView');
+      const spillView = document.getElementById('spillDualView');
+      const allChartsLayout = document.getElementById('allChartsLayout');
+      const all6DonutPanel = document.getElementById('all6DonutPanel');
+
+      if (key === 'spill') {
+        stdView.style.display = 'none';
+        spillView.classList.add('active');
+
+        const spillData = liveDataset.spill || {};
+        const fbInfo = spillData.fbDetail || { reach: '0', engage: '0', followers: '0 / 0p', reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] };
+        const igInfo = spillData.igDetail || { reach: '0', engage: '0', followers: '0 / 0p', reachSeries: [0,0,0,0,0,0], engageSeries: [0,0,0,0,0,0] };
+
+        document.getElementById('spillFbReach').textContent = fbInfo.reach;
+        document.getElementById('spillFbEngage').textContent = fbInfo.engage;
+        document.getElementById('spillFbFollowers').textContent = fbInfo.followers;
+
+        document.getElementById('spillIgReach').textContent = igInfo.reach;
+        document.getElementById('spillIgEngage').textContent = igInfo.engage;
+        document.getElementById('spillIgFollowers').textContent = igInfo.followers;
+
+        if (spillFbChart) spillFbChart.destroy();
+        spillFbChart = new Chart(document.getElementById('spillFbChart').getContext('2d'), {
+          type: 'line',
+          data: {
+            labels: liveDataset.labels,
+            datasets: [
+              {
+                label: 'Jangkauan FB',
+                data: fbInfo.reachSeries,
+                borderColor: '#38bdf8',
+                backgroundColor: 'rgba(56, 189, 248, 0.14)',
+                borderWidth: 2.5,
+                tension: 0.36,
+                fill: true
+              },
+              {
+                label: 'Interaksi FB',
+                data: fbInfo.engageSeries,
+                borderColor: '#e2e8f0',
+                backgroundColor: 'rgba(226, 232, 240, 0.08)',
+                borderWidth: 2,
+                tension: 0.36,
+                fill: true
+              }
+            ]
+          },
+          options: buildChartOptions('#cbd5e1')
         });
-      } else if (tab === "spill") {
-        document.getElementById("spillDualCharts").classList.remove("hidden");
-        document.getElementById("spillStudioBar").classList.remove("hidden");
-        const fb = d.fbDetail || d, ig = d.igDetail || d;
-        document.getElementById("spillFbMeta").textContent = `${fmt(fb.followers)} Pengikut • ${fmt(fb.postsCount)} Post`;
-        document.getElementById("spillIgMeta").textContent = `${fmt(ig.followers)} Pengikut • ${fmt(ig.postsCount)} Post`;
-        charts.fb = new Chart(document.getElementById("spillFbCanvas"), lineCfg(fb.labels || d.labels, fb.reachSeries, fb.engageSeries));
-        charts.ig = new Chart(document.getElementById("spillIgCanvas"), lineCfg(ig.labels || d.labels, ig.reachSeries, ig.engageSeries));
+
+        if (spillIgChart) spillIgChart.destroy();
+        spillIgChart = new Chart(document.getElementById('spillIgChart').getContext('2d'), {
+          type: 'line',
+          data: {
+            labels: liveDataset.labels,
+            datasets: [
+              {
+                label: 'Jangkauan IG',
+                data: igInfo.reachSeries,
+                borderColor: '#f43f5e',
+                backgroundColor: 'rgba(244, 63, 94, 0.15)',
+                borderWidth: 2.5,
+                tension: 0.36,
+                fill: true
+              },
+              {
+                label: 'Interaksi IG',
+                data: igInfo.engageSeries,
+                borderColor: '#fda4af',
+                backgroundColor: 'rgba(253, 164, 175, 0.08)',
+                borderWidth: 2,
+                tension: 0.36,
+                fill: true
+              }
+            ]
+          },
+          options: buildChartOptions('#cbd5e1')
+        });
+        return;
+      }
+
+      spillView.classList.remove('active');
+      stdView.style.display = 'block';
+
+      if (key === 'all') {
+        allChartsLayout.classList.add('with-donut');
+        all6DonutPanel.style.display = 'flex';
+        renderAll6DonutChart();
       } else {
-        document.getElementById("singlePageChart").classList.remove("hidden");
-        document.getElementById("singleChartTitle").textContent = `Analitik — ${d.name || "Halaman"}`;
-        charts.single = new Chart(document.getElementById("singleLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
+        allChartsLayout.classList.remove('with-donut');
+        all6DonutPanel.style.display = 'none';
       }
-    }
 
-    document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
-      b.classList.add("active");
-      tab = b.dataset.page;
-      render();
-    }));
+      const d = liveDataset[key] || liveDataset.all;
+      document.getElementById('kpiReach').textContent = d.reach;
+      document.getElementById('kpiReachTrend').textContent = d.reachTrend;
+      document.getElementById('kpiEngage').textContent = d.engage;
+      document.getElementById('kpiEngageTrend').textContent = d.engageTrend;
+      document.getElementById('kpiFollowers').textContent = d.followers;
+      document.getElementById('kpiFollowersTrend').textContent = d.followersTrend;
+      document.getElementById('kpiPosts').textContent = d.posts;
 
-    initLinks();
-    document.querySelectorAll(".reveal-up").forEach(el => el.classList.add("is-visible"));
-    fetch(URLS.api).then(r => r.json()).then(data => {
-      payload = data;
-      if (data.driveStats) {
-        if (data.driveStats.designsCount) document.getElementById("statDesignsCount").textContent = data.driveStats.designsCount;
-        if (data.driveStats.certsCount) document.getElementById("statCertsCount").textContent = data.driveStats.certsCount;
-      }
-      document.getElementById("syncStatusText").textContent = `Terhubung Live • Pembaruan: ${data.lastSynced || "Baru saja"}`;
-      render();
-    }).catch(() => {
-      document.getElementById("syncStatusText").textContent = "Menunggu koneksi Web App...";
-    });
-  </script>
-</body>
-</html>
-  <script>
-    const URLS = {
-      api: "https://google.com",
-      studio: "https://google.com",
-      photo: "https://google.com",
-      photoFallback: "https://googleusercontent.com",
-      cv: "https://google.com",
-      design: "https://google.com",
-      cert: "https://google.com",
-      wa: "https://wa.me",
-      li: "https://linkedin.com"
-    };
-    const NEON = [
-      { b: "#00f5d4", bg: "rgba(0,245,212,0.85)" },
-      { b: "#ff2a85", bg: "rgba(255,42,133,0.85)" },
-      { b: "#facc15", bg: "rgba(250,204,21,0.85)" },
-      { b: "#10b981", bg: "rgba(16,185,129,0.85)" },
-      { b: "#a855f7", bg: "rgba(168,85,247,0.85)" },
-      { b: "#38bdf8", bg: "rgba(56,189,248,0.85)" }
-    ];
-    let payload = null, tab = "all", charts = {};
-    const fmt = n => Number(n || 0).toLocaleString("id-ID");
-
-    function initLinks() {
-      const img = document.getElementById("heroPortraitImg");
-      img.src = URLS.photo;
-      img.onerror = () => { img.onerror = null; img.src = URLS.photoFallback; };
-      ["navWaBtn", "footWaBtn"].forEach(id => document.getElementById(id).href = URLS.wa);
-      ["heroCvBtn", "credEduBtn", "footCvBtn"].forEach(id => document.getElementById(id).href = URLS.cv);
-      ["heroLiBtn", "footLiBtn"].forEach(id => document.getElementById(id).href = URLS.li);
-      ["workDesignBtn", "footDriveBtn"].forEach(id => document.getElementById(id).href = URLS.design);
-      document.getElementById("credCertBtn").href = URLS.cert;
-      document.getElementById("studioLaunchBtn").href = URLS.studio;
-      const pages = [
-        ["Spill Barang Murah", "https://facebook.com"],
-        ["Flash Kabar", "https://facebook.com"],
-        ["Warisan Adat", "https://facebook.com"],
-        ["Pulang Kampung", "https://facebook.com"],
-        ["Dapur Ummah", "https://facebook.com"]
-      ];
-      document.getElementById("workPagePills").innerHTML = pages.map(p => `<a href="${p[1]}" target="_blank" rel="noopener">${p[0]} ↗</a>`).join("");
-      const tools = [["Ps","#31A8FF","Photoshop"],["Cv","#00C4CC","Canva"],["Xl","#22C55E","Excel / Sheets"],["Mt","#38BDF8","Meta Ads"],["Tk","#F43F5E","TikTok Ads"],["Gs","#60A5FA","Apps Script"]];
-      document.getElementById("toolsStackGrid").innerHTML = tools.map(t => `<div class="tool-tile"><div class="tool-svg-box"><strong style="color:${t[1]};font-family:Outfit,sans-serif;font-size:15px">${t[0]}</strong></div><span>${t[2]}</span></div>`).join("");
-    }
-
-    function lineCfg(labels, r, e) {
-      return {
-        type: "line",
+      if (fbMainChart) fbMainChart.destroy();
+      fbMainChart = new Chart(document.getElementById('fbGrowthChart').getContext('2d'), {
+        type: 'line',
         data: {
-          labels: labels || ["M1","M2","M3","M4","M5","M6"],
+          labels: liveDataset.labels,
           datasets: [
-            { label: "Jangkauan", data: r || [], borderColor: "#38bdf8", backgroundColor: "rgba(56,189,248,0.14)", borderWidth: 2.5, tension: 0.38, fill: true },
-            { label: "Interaksi", data: e || [], borderColor: "#a855f7", backgroundColor: "rgba(168,85,247,0.08)", borderWidth: 2.2, tension: 0.38, fill: true }
+            {
+              label: 'Jangkauan (Reach)',
+              data: d.reachSeries,
+              borderColor: '#f8fafc',
+              backgroundColor: 'rgba(248, 250, 252, 0.09)',
+              borderWidth: 2.5,
+              tension: 0.36,
+              fill: true
+            },
+            {
+              label: 'Interaksi (Engagement)',
+              data: d.engageSeries,
+              borderColor: '#38bdf8',
+              backgroundColor: 'rgba(56, 189, 248, 0.14)',
+              borderWidth: 2.2,
+              tension: 0.36,
+              fill: true
+            }
           ]
         },
-        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: "#cbd5e1" } } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { beginAtZero: true, ticks: { color: "#94a3b8" } } } }
-      };
+        options: buildChartOptions('#cbd5e1')
+      });
     }
 
-    function render() {
-      if (!payload || !payload.pages) return;
-      const d = payload.pages[tab] || payload.pages.all;
-      document.getElementById("metricReach").textContent = fmt(d.reach);
-      document.getElementById("metricEngage").textContent = fmt(d.engagement);
-      document.getElementById("metricFollowers").textContent = fmt(d.followers);
-      document.getElementById("metricPosts").textContent = fmt(d.postsCount);
-      ["allModeCharts","spillDualCharts","singlePageChart","spillStudioBar"].forEach(id => document.getElementById(id).classList.add("hidden"));
-      Object.values(charts).forEach(c => c.destroy());
-      charts = {};
+    function switchFbPage(key, btnEl) {
+      activePageKey = key;
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      if (btnEl) btnEl.classList.add('active');
+      renderAnalyticsView(key);
+    }
 
-      if (tab === "all") {
-        document.getElementById("allModeCharts").classList.remove("hidden");
-        charts.all = new Chart(document.getElementById("allLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
-        const items = payload.breakdown6 || [];
-        charts.donut = new Chart(document.getElementById("accountsDonutCanvas"), {
-          type: "doughnut",
-          data: {
-            labels: items.map(i => i.name),
-            datasets: [{ data: items.map(i => Math.max(Number(i.value || 1), 1)), backgroundColor: NEON.map(c => c.bg), borderColor: NEON.map(c => c.b), borderWidth: 2.5, hoverOffset: 10 }]
-          },
-          options: {
-            responsive: true, maintainAspectRatio: false, cutout: "66%",
-            plugins: {
-              legend: { display: false },
-              tooltip: { callbacks: { label: ctx => { const a = items[ctx.dataIndex] || {}; return [` Kontribusi: ${a.percent || 0}%`, ` Jangkauan: ${fmt(a.reach)}`, ` Interaksi: ${fmt(a.engagement)}`, ` ${fmt(a.followers)} Pengikut • ${fmt(a.postsCount)} Post`]; } } }
-            }
+    async function syncLiveDataFromAppsScript() {
+      const statusEl = document.getElementById('syncStatusText');
+      if (!APPS_SCRIPT_REALTIME_URL) {
+        statusEl.textContent = 'Mode Pratinjau • Menunggu URL Web App';
+        return;
+      }
+
+      try {
+        const res = await fetch(APPS_SCRIPT_REALTIME_URL + '?t=' + Date.now());
+        const json = await res.json();
+
+        if (json && json.fb) {
+          liveDataset = json.fb;
+          if (json.drive) {
+            if (json.drive.totalDesigns) document.getElementById('statDesignsCount').textContent = json.drive.totalDesigns;
+            if (json.drive.totalCertificates) document.getElementById('statCertsCount').textContent = json.drive.totalCertificates;
+          }
+          statusEl.textContent = 'Terhubung Live ke Graph API (6 Akun) & Google Drive • Pembaruan terakhir: ' + (json.lastSynced || 'Baru saja');
+          renderAnalyticsView(activePageKey);
+        }
+      } catch (err) {
+        statusEl.textContent = 'Menampilkan data tersimpan • Sinkronisasi otomatis tiap jam';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      renderAnalyticsView('all');
+      syncLiveDataFromAppsScript();
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
           }
         });
-      } else if (tab === "spill") {
-        document.getElementById("spillDualCharts").classList.remove("hidden");
-        document.getElementById("spillStudioBar").classList.remove("hidden");
-        const fb = d.fbDetail || d, ig = d.igDetail || d;
-        document.getElementById("spillFbMeta").textContent = `${fmt(fb.followers)} Pengikut • ${fmt(fb.postsCount)} Post`;
-        document.getElementById("spillIgMeta").textContent = `${fmt(ig.followers)} Pengikut • ${fmt(ig.postsCount)} Post`;
-        charts.fb = new Chart(document.getElementById("spillFbCanvas"), lineCfg(fb.labels || d.labels, fb.reachSeries, fb.engageSeries));
-        charts.ig = new Chart(document.getElementById("spillIgCanvas"), lineCfg(ig.labels || d.labels, ig.reachSeries, ig.engageSeries));
-      } else {
-        document.getElementById("singlePageChart").classList.remove("hidden");
-        document.getElementById("singleChartTitle").textContent = `Analitik — ${d.name || "Halaman"}`;
-        charts.single = new Chart(document.getElementById("singleLineCanvas"), lineCfg(d.labels, d.reachSeries, d.engageSeries));
-      }
-    }
+      }, { threshold: 0.1 });
 
-    document.querySelectorAll(".filter-btn").forEach(b => b.addEventListener("click", () => {
-      document.querySelectorAll(".filter-btn").forEach(x => x.classList.remove("active"));
-      b.classList.add("active");
-      tab = b.dataset.page;
-      render();
-    }));
-
-    initLinks();
-    document.querySelectorAll(".reveal-up").forEach(el => el.classList.add("is-visible"));
-    fetch(URLS.api).then(r => r.json()).then(data => {
-      payload = data;
-      if (data.driveStats) {
-        if (data.driveStats.designsCount) document.getElementById("statDesignsCount").textContent = data.driveStats.designsCount;
-        if (data.driveStats.certsCount) document.getElementById("statCertsCount").textContent = data.driveStats.certsCount;
-      }
-      document.getElementById("syncStatusText").textContent = `Terhubung Live • Pembaruan: ${data.lastSynced || "Baru saja"}`;
-      render();
-    }).catch(() => {
-      document.getElementById("syncStatusText").textContent = "Menunggu koneksi Web App...";
+      document.querySelectorAll('.reveal-item').forEach(el => observer.observe(el));
     });
   </script>
 </body>

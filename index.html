@@ -947,70 +947,61 @@
     });
   </script>
   <script>
-    (function() {
-      function animateCounter(el, finalText) {
-        if (el.dataset.animating === finalText) return;
-        // Jangan sentuh teks yang punya tanda plus (+), garis miring (/), atau bukan angka murni
-        if (/[+\/]/.test(finalText)) return;
+(function() {
+  function animateCounter(el, finalText) {
+    if (el.dataset.done === finalText) return;
+    const match = finalText.match(/^([\d.]+)(\s*(?:Pengikut|Post|%))?$/);
+    if (!match) return;
 
-        const match = finalText.match(/^([^\d\-]*)([\d.]+)(.*)$/);
-        if (!match) return;
+    const numStr = match[1];
+    const suffix = match[2] || '';
+    const targetVal = parseInt(numStr.replace(/\./g, ''), 10);
+    if (isNaN(targetVal) || targetVal <= 0) return;
 
-        const prefix = match[1];
-        const numStr = match[2];
-        const suffix = match[3];
-        const targetVal = parseInt(numStr.replace(/\./g, ''), 10);
+    el.dataset.done = finalText;
+    const duration = 900;
+    const startTime = performance.now();
 
-        if (isNaN(targetVal) || targetVal <= 0) return;
+    function step(now) {
+      const progress = Math.min((now - startTime) / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      const currentVal = Math.round(targetVal * ease);
+      el.textContent = currentVal.toLocaleString('id-ID') + suffix;
 
-        el.dataset.animating = finalText;
-        const duration = 1200;
-        const startTime = performance.now();
-
-      function step(now) {
-        const progress = Math.min((now - startTime) / duration, 1);
-        const ease = 1 - Math.pow(1 - progress, 4);
-        const currentVal = Math.round(targetVal * ease);
-        const formatted = currentVal.toLocaleString('id-ID');
-        el.textContent = prefix + formatted + suffix;
-
-        if (progress < 1) {
-          requestAnimationFrame(step);
-        } else {
-          el.textContent = finalText;
-        }
+      if (progress < 1) {
+        requestAnimationFrame(step);
+      } else {
+        el.textContent = finalText;
       }
-      requestAnimationFrame(step);
     }
+    requestAnimationFrame(step);
+  }
 
-    function scanAnalyticsNumbers() {
-      // Hanya jalankan di area Pertumbuhan & Jangkauan Media Sosial (abaikan kartu biodata atas)
-      const container = document.querySelector('#analytics, .analytics-panel, #content-engine');
-      if (!container) return;
+  function runCountOnce() {
+    const area = document.querySelector('#analytics, .analytics-panel, #content-engine');
+    if (!area) return;
 
-      container.querySelectorAll('h2, h3, strong, b, span, div').forEach(el => {
-        if (el.children.length === 0) {
-          const txt = el.textContent.trim();
-          // Cocokkan format seperti "22.532", "1.856", "57 Pengikut", "254 Post", "24%"
-          if (/^[\d.]+(\s*(Pengikut|Post|%))?$/.test(txt) && el.dataset.animating !== txt) {
-            animateCounter(el, txt);
-          }
-        }
-      });
+    area.querySelectorAll('.kpi-value, .metric-value, .stat-value, #donutLegendList span:last-child, .spill-stat-value').forEach(el => {
+      const txt = el.textContent.trim();
+      if (/^[\d.]+(\s*(Pengikut|Post|%))?$/.test(txt)) {
+        animateCounter(el, txt);
+      }
+    });
+  }
+
+  // 1. Jalankan 1x setelah sinkronisasi awal selesai
+  window.addEventListener('load', () => {
+    setTimeout(runCountOnce, 400);
+    setTimeout(runCountOnce, 1500);
+  });
+
+  // 2. Jalankan 1x saja setiap kali tombol tab akun diklik
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('button, .tab-btn, .account-tab')) {
+      setTimeout(runCountOnce, 120);
     }
-
-    window.addEventListener('load', () => setTimeout(scanAnalyticsNumbers, 300));
-
-    const observer = new MutationObserver(() => {
-      scanAnalyticsNumbers();
-      });
-
-      observer.observe(document.body, {
-        childList: true,
-        subtree: true,
-        characterData: true
-      });
-    })();
-  </script>
+  });
+})();
+</script>
 </body>
 </html>
